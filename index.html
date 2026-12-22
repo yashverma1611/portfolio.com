@@ -1,0 +1,1891 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO & Social Metadata -->
+  <title>Yash Kumar Verma — Vibe Coder &amp; Creative Technologist</title>
+  <meta name="title" content="Yash Kumar Verma — Vibe Coder &amp; Creative Technologist" />
+  <meta name="description" content="Yash Kumar Verma — Vibe Coder &amp; Creative Technologist based in Lucknow, India. Turning spatial datasets, live APIs, and AI workflows into 11 shipped web apps and interactive prototypes." />
+  <meta name="keywords" content="Yash Kumar Verma, Vibe Coder, Creative Technologist, AI Workflows, QGIS, Leaflet, Open-Meteo API, Flask, Chart.js, Lucknow, BCA" />
+  <meta name="author" content="Yash Kumar Verma" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yashverma1611.github.io/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Yash Kumar Verma — Vibe Coder &amp; Creative Technologist" />
+  <meta property="og:description" content="Ideas built at AI velocity. Explore all 11 projects, interactive wireframe-to-live slider, verified credentials, and resume PDF." />
+  <meta property="og:url" content="https://yashverma1611.github.io/" />
+  <meta property="og:image" content="https://yashverma1611.github.io/assets/previews/flood-dss.png" />
+  <meta property="og:locale" content="en_IN" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yash Kumar Verma — Vibe Coder &amp; Creative Technologist" />
+  <meta name="twitter:description" content="11 shipped web apps, spatial GIS portals, and AI-assisted prototypes by Yash Kumar Verma." />
+  <meta name="twitter:image" content="https://yashverma1611.github.io/assets/previews/flood-dss.png" />
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#090A0D" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Condensed Display + Clean UI + Monospace Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yash Kumar Verma",
+    "url": "https://yashverma1611.github.io/",
+    "image": "https://yashverma1611.github.io/assets/previews/flood-dss.png",
+    "jobTitle": "Vibe Coder & Creative Technologist",
+    "email": "mailto:90yashkumar@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lucknow", "addressRegion": "Uttar Pradesh", "addressCountry": "India" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "City College of Management, Lucknow" },
+      { "@type": "EducationalOrganization", "name": "Mahavir Inter College, Aliganj, Lucknow" }
+    ],
+    "sameAs": ["https://github.com/yashverma1611", "https://www.linkedin.com/in/yash-kumar-verma-7405a4405/"],
+    "knowsAbout": ["Vibe Coding", "AI-Assisted Prototyping", "QGIS", "Leaflet.js", "Open-Meteo APIs", "Chart.js", "Flask", "JavaScript ES6+", "Tailwind CSS"]
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090A0D;
+      --surface: #111216;
+      --surface-2: #17181E;
+      --border: rgba(255, 255, 255, 0.09);
+      --accent: #FF4D29;
+      --accent-soft: rgba(255, 77, 41, 0.14);
+      --cyan: #22D3EE;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: clip;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { background: transparent; border: none; color: inherit; cursor: pointer; font-family: inherit; }
+    input, textarea { font-family: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    .font-display {
+      font-family: 'Barlow Condensed', 'Bahnschrift Condensed', 'Arial Narrow', 'Impact', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      line-height: 0.96;
+      font-weight: 800;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* Subtle architectural blueprint grid background */
+    .canvas-grid {
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Sticky Glass Navigation */
+    .kairo-nav {
+      background: rgba(9, 10, 13, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Scroll-Built Node States (Wireframe -> Figma Selection -> Built) */
+    [data-build-node] {
+      position: relative;
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.45s ease;
+    }
+    [data-build-node] .wireframe-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 15;
+      background: rgba(13, 14, 18, 0.86);
+      border: 1px dashed rgba(148, 163, 184, 0.32);
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.45s ease;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    [data-build-node][data-build-state="wireframe"] .wireframe-overlay {
+      opacity: 0.92;
+    }
+    [data-build-node][data-build-state="building"] .wireframe-overlay {
+      opacity: 0.35;
+    }
+    [data-build-node][data-build-state="built"] .wireframe-overlay {
+      opacity: 0;
+    }
+
+    /* Active Figma Bounding Box & Resize Handles */
+    .figma-frame {
+      position: absolute;
+      inset: -3px;
+      border: 1.5px solid var(--cyan);
+      border-radius: 14px;
+      pointer-events: none;
+      z-index: 25;
+      opacity: 0;
+      transition: opacity 0.28s ease;
+      box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.16), 0 0 22px rgba(34, 211, 238, 0.18);
+    }
+    [data-build-node][data-build-state="building"] .figma-frame {
+      opacity: 1;
+    }
+    .figma-handle {
+      position: absolute;
+      width: 7px;
+      height: 7px;
+      background: #090A0D;
+      border: 1.5px solid var(--cyan);
+    }
+    .figma-handle.tl { top: -4px; left: -4px; }
+    .figma-handle.tr { top: -4px; right: -4px; }
+    .figma-handle.bl { bottom: -4px; left: -4px; }
+    .figma-handle.br { bottom: -4px; right: -4px; }
+    .figma-dim-badge {
+      position: absolute;
+      top: -22px;
+      left: 8px;
+      background: var(--cyan);
+      color: #050608;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* Interactive Before/After Wireframe-to-Live Comparison Slider */
+    .compare-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 1rem;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0D0E12;
+      user-select: none;
+      touch-action: pan-y;
+    }
+    .compare-wireframe-layer {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 calc(100% - var(--split, 50%)) 0 0);
+      background: #14161B;
+      z-index: 2;
+    }
+    .compare-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--split, 50%);
+      width: 2px;
+      background: var(--accent);
+      z-index: 5;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .compare-handle {
+      position: absolute;
+      top: 50%;
+      left: var(--split, 50%);
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      border: 2px solid #090A0D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 800;
+      box-shadow: 0 8px 25px rgba(255, 77, 41, 0.55);
+      z-index: 6;
+      cursor: ew-resize;
+    }
+
+    .vermilion-btn {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(255, 77, 41, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    }
+    .vermilion-btn:hover {
+      box-shadow: 0 0 32px rgba(255, 77, 41, 0.6);
+      transform: translateY(-1px);
+    }
+
+    .tab-btn {
+      position: relative;
+      padding-bottom: 0.55rem;
+      color: #94A3B8;
+      transition: color 0.2s ease;
+    }
+    .tab-btn.active {
+      color: #ffffff;
+    }
+    .tab-btn.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    /* Built-in fallback utilities for offline/strict networks */
+    .hidden { display: none; }
+    #certModal.hidden, #mobileNavDrawer.hidden, #contactFeedback.hidden { display: none !important; }
+    .flex { display: flex; } .inline-flex { display: inline-flex; align-items: center; }
+    .flex-col { flex-direction: column; } .flex-wrap { flex-wrap: wrap; } .flex-1 { flex: 1 1 0%; } .shrink-0 { flex-shrink: 0; } .min-w-0 { min-width: 0; }
+    .items-center { align-items: center; } .items-start { align-items: flex-start; } .items-end { align-items: flex-end; }
+    .justify-between { justify-content: space-between; } .justify-center { justify-content: center; }
+    .grid { display: grid; } .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); } .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .col-span-4 { grid-column: span 4 / span 4; } .col-span-8 { grid-column: span 8 / span 8; } .col-span-full { grid-column: 1 / -1; }
+    .gap-1\.5 { gap: 0.375rem; } .gap-2 { gap: 0.5rem; } .gap-2\.5 { gap: 0.625rem; } .gap-3 { gap: 0.75rem; } .gap-4 { gap: 1rem; } .gap-5 { gap: 1.25rem; } .gap-6 { gap: 1.5rem; } .gap-8 { gap: 2rem; }
+    .w-full { width: 100%; } .w-2 { width: 0.5rem; } .w-2\.5 { width: 0.625rem; } .w-6 { width: 1.5rem; } .w-14 { width: 3.5rem; } .w-36 { width: 9rem; } .w-3\/4 { width: 75%; }
+    .h-full { height: 100%; } .h-2 { height: 0.5rem; } .h-2\.5 { height: 0.625rem; } .h-3 { height: 0.75rem; } .h-3\.5 { height: 0.875rem; } .h-6 { height: 1.5rem; } .h-8 { height: 2rem; } .h-14 { height: 3.5rem; } .h-16 { height: 4rem; } .h-24 { height: 6rem; } .h-28 { height: 7rem; } .h-48 { height: 12rem; } .h-60 { height: 15rem; }
+    .aspect-\[16\/9\] { aspect-ratio: 16 / 9; } .object-cover { object-fit: cover; } .object-top { object-position: top; }
+    .max-w-7xl { max-width: 80rem; } .max-w-5xl { max-width: 64rem; } .max-w-3xl { max-width: 48rem; } .max-w-2xl { max-width: 42rem; } .mx-auto { margin-left: auto; margin-right: auto; } .ml-auto { margin-left: auto; } .ml-1 { margin-left: 0.25rem; }
+    .p-2 { padding: 0.5rem; } .p-3 { padding: 0.75rem; } .p-3\.5 { padding: 0.875rem; } .p-4 { padding: 1rem; } .p-5 { padding: 1.25rem; } .p-6 { padding: 1.5rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; } .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; } .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; } .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; } .px-4 { padding-left: 1rem; padding-right: 1rem; } .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; } .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; } .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; } .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; } .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; } .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; } .py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; } .py-12 { padding-top: 3rem; padding-bottom: 3rem; } .py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+    .pt-2 { padding-top: 0.5rem; } .pt-3 { padding-top: 0.75rem; } .pt-4 { padding-top: 1rem; } .pt-10 { padding-top: 2.5rem; } .pb-3 { padding-bottom: 0.75rem; } .pb-3\.5 { padding-bottom: 0.875rem; } .pb-16 { padding-bottom: 4rem; } .pb-24 { padding-bottom: 6rem; } .pl-2\.5 { padding-left: 0.625rem; } .pl-3 { padding-left: 0.75rem; }
+    .mb-1 { margin-bottom: 0.25rem; } .mb-2 { margin-bottom: 0.5rem; } .mb-3 { margin-bottom: 0.75rem; } .mb-4 { margin-bottom: 1rem; } .mb-6 { margin-bottom: 1.5rem; } .mb-8 { margin-bottom: 2rem; } .mb-10 { margin-bottom: 2.5rem; } .mt-1 { margin-top: 0.25rem; } .mt-2 { margin-top: 0.5rem; } .mt-4 { margin-top: 1rem; } .mt-6 { margin-top: 1.5rem; }
+    .relative { position: relative; } .absolute { position: absolute; } .fixed { position: fixed; } .sticky { position: sticky; } .top-0 { top: 0; } .top-3 { top: 0.75rem; } .right-3 { right: 0.75rem; } .bottom-4 { bottom: 1rem; } .left-1\/2 { left: 50%; } .inset-0 { top: 0; right: 0; bottom: 0; left: 0; } .z-10 { z-index: 10; } .z-30 { z-index: 30; } .z-40 { z-index: 40; } .z-50 { z-index: 50; }
+    .-translate-x-1\/2 { transform: translateX(-50%); }
+    .max-w-\[calc\(100vw-1\.5rem\)\] { max-width: calc(100vw - 1.5rem); }
+    .rounded { border-radius: 0.25rem; } .rounded-lg { border-radius: 0.5rem; } .rounded-xl { border-radius: 0.75rem; } .rounded-2xl { border-radius: 1rem; } .rounded-full { border-radius: 9999px; }
+    .border { border: 1px solid rgba(255,255,255,0.1); } .border-dashed { border-style: dashed; } .border-t { border-top: 1px solid rgba(255,255,255,0.1); } .border-b { border-bottom: 1px solid rgba(255,255,255,0.1); } .border-l { border-left: 1px solid rgba(255,255,255,0.14); }
+    .border-white\/10 { border-color: rgba(255,255,255,0.1); } .border-white\/15 { border-color: rgba(255,255,255,0.15); } .border-white\/20 { border-color: rgba(255,255,255,0.2); } .pr-8 { padding-right: 2rem; } .max-h-\[90vh\] { max-height: 90vh; } .bg-black\/85 { background-color: rgba(0,0,0,0.85); } .border-slate-500 { border-color: #64748b; } .border-slate-600 { border-color: #475569; } .border-cyan-400\/50 { border-color: rgba(34,211,238,0.5); } .border-cyan-500\/30 { border-color: rgba(6,182,212,0.3); } .border-emerald-500\/30 { border-color: rgba(16,185,129,0.3); } .border-\[\#FF4D29\]\/35 { border-color: rgba(255,77,41,0.35); } .border-\[\#FF4D29\]\/30 { border-color: rgba(255,77,41,0.3); } .border-\[\#FF4D29\]\/40 { border-color: rgba(255,77,41,0.4); }
+    .text-\[10px\] { font-size: 10px; } .text-\[11px\] { font-size: 11px; } .text-xs { font-size: 0.75rem; } .text-sm { font-size: 0.875rem; } .text-base { font-size: 1rem; } .text-lg { font-size: 1.125rem; } .text-xl { font-size: 1.25rem; } .text-2xl { font-size: 1.5rem; } .text-3xl { font-size: 1.875rem; } .text-4xl { font-size: 2.25rem; }
+    .font-bold { font-weight: 700; } .font-extrabold { font-weight: 800; } .uppercase { text-transform: uppercase; } .leading-none { line-height: 1; } .leading-tight { line-height: 1.25; } .leading-relaxed { line-height: 1.625; } .text-center { text-align: center; } .tracking-wide { letter-spacing: 0.025em; } .tracking-wider { letter-spacing: 0.05em; } .tracking-widest { letter-spacing: 0.1em; }
+    .text-white { color: #ffffff; } .text-slate-200 { color: #e2e8f0; } .text-slate-300 { color: #cbd5e1; } .text-slate-400 { color: #94a3b8; } .text-slate-500 { color: #64748b; } .text-slate-600 { color: #475569; } .text-cyan-300 { color: #67e8f9; } .text-cyan-400 { color: #22d3ee; } .text-emerald-300 { color: #6ee7b7; } .text-emerald-400 { color: #34d399; } .text-amber-300 { color: #fcd34d; } .text-purple-300 { color: #d8b4fe; } .text-red-400 { color: #f87171; } .text-\[\#FF4D29\] { color: #FF4D29; } .text-\[\#050608\] { color: #050608; }
+    .bg-\[\#07080A\] { background-color: #07080A; } .bg-\[\#090A0D\] { background-color: #090A0D; } .bg-\[\#0C0D11\] { background-color: #0C0D11; } .bg-\[\#0D0E12\] { background-color: #0D0E12; } .bg-\[\#111216\] { background-color: #111216; } .bg-\[\#17181E\] { background-color: #17181E; } .bg-\[\#FF4D29\] { background-color: #FF4D29; } .bg-\[\#FF4D29\]\/15 { background-color: rgba(255,77,41,0.15); } .bg-\[\#22D3EE\] { background-color: #22D3EE; }
+    .bg-black { background-color: #000000; } .bg-black\/50 { background-color: rgba(0,0,0,0.5); } .bg-black\/80 { background-color: rgba(0,0,0,0.8); } .bg-white\/5 { background-color: rgba(255,255,255,0.05); } .bg-white\/10 { background-color: rgba(255,255,255,0.1); }
+    .bg-cyan-500\/10 { background-color: rgba(6,182,212,0.1); } .bg-emerald-500\/10 { background-color: rgba(16,185,129,0.1); } .bg-emerald-400 { background-color: #34d399; } .bg-amber-400 { background-color: #fbbf24; }
+    .bg-slate-700\/70 { background-color: rgba(51,65,85,0.7); } .bg-slate-800 { background-color: #1e293b; } .bg-slate-800\/35 { background-color: rgba(30,41,59,0.35); } .bg-slate-800\/40 { background-color: rgba(30,41,59,0.4); } .bg-slate-800\/70 { background-color: rgba(30,41,59,0.7); } .bg-slate-900\/50 { background-color: rgba(15,23,42,0.5); }
+    .space-y-1\.5 > * + * { margin-top: 0.375rem; } .space-y-2 > * + * { margin-top: 0.5rem; } .space-y-2\.5 > * + * { margin-top: 0.625rem; } .space-y-3 > * + * { margin-top: 0.75rem; } .space-y-3\.5 > * + * { margin-top: 0.875rem; } .space-y-4 > * + * { margin-top: 1rem; } .space-y-5 > * + * { margin-top: 1.25rem; } .space-y-8 > * + * { margin-top: 2rem; } .-space-x-1\.5 > * + * { margin-left: -0.375rem; } .ring-2 { box-shadow: 0 0 0 2px #090A0D; } .ring-\[\#090A0D\] { --tw-ring-color: #090A0D; } .overflow-hidden { overflow: hidden; } .overflow-y-auto { overflow-y: auto; } .whitespace-nowrap { white-space: nowrap; } .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .text-left { text-align: left; }
+    @media (min-width: 640px) { .sm\:inline { display: inline; } .sm\:inline-block { display: inline-block; } .sm\:inline-flex { display: inline-flex; } .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .sm\:flex-row { flex-direction: row; } .sm\:items-center { align-items: center; } .sm\:px-4 { padding-left: 1rem; padding-right: 1rem; } .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; } .sm\:pt-14 { padding-top: 3.5rem; } .sm\:text-sm { font-size: 0.875rem; } .sm\:text-base { font-size: 1rem; } .sm\:text-5xl { font-size: 3rem; } }
+    @media (min-width: 768px) { .md\:inline-flex { display: inline-flex; } .md\:w-72 { width: 18rem; } .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .md\:flex-row { flex-direction: row; } .md\:items-center { align-items: center; } .md\:items-end { align-items: flex-end; } .md\:text-left { text-align: left; } }
+    @media (min-width: 1024px) { .lg\:hidden { display: none !important; } .lg\:flex { display: flex !important; } .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lg\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); } .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); } .lg\:col-span-5 { grid-column: span 5 / span 5; } .lg\:col-span-7 { grid-column: span 7 / span 7; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wireframe-overlay, .figma-frame { display: none !important; }
+    }
+
+    /* 24x7 AI Twin Launcher & Chat Drawer (Kairo Dark Charcoal + Vermilion + Cyan) */
+    #yashAiLauncherWrap {
+      position: fixed;
+      right: 0.75rem;
+      bottom: 1rem;
+      z-index: 45;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.5rem;
+      max-width: calc(100vw - 1.5rem);
+    }
+    @media (min-width: 640px) {
+      #yashAiLauncherWrap {
+        right: 1.25rem;
+      }
+    }
+    .yash-ai-teaser {
+      width: min(268px, calc(100vw - 1.5rem));
+      background: rgba(17, 18, 22, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      border-radius: 0.9rem;
+      padding: 0.65rem 0.75rem;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.78);
+    }
+    .yash-ai-fab {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 0.95rem;
+      border-radius: 9999px;
+      background: rgba(17, 18, 22, 0.96);
+      border: 1px solid rgba(255, 77, 41, 0.65);
+      color: #ffffff;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.75), 0 0 18px rgba(255, 77, 41, 0.25);
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .yash-ai-fab:hover {
+      transform: translateY(-1px);
+      background: #FF4D29;
+      border-color: #FF4D29;
+    }
+    #yashAiPanel {
+      position: fixed;
+      right: 0.75rem;
+      bottom: 0.75rem;
+      z-index: 55;
+      width: calc(100vw - 1.5rem);
+      max-width: 392px;
+      height: min(560px, calc(100vh - 1.5rem));
+      background: rgba(12, 13, 17, 0.98);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      border-radius: 1rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    #yashAiPanel.hidden, #yashAiTeaser.hidden { display: none !important; }
+    @media (min-width: 640px) {
+      #yashAiPanel {
+        right: 1.25rem;
+        bottom: 1.25rem;
+      }
+    }
+    .yash-ai-msg-bot {
+      background: #17181E;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #E2E8F0;
+      border-radius: 0.85rem 0.85rem 0.85rem 0.2rem;
+    }
+    .yash-ai-msg-user {
+      background: rgba(255, 77, 41, 0.16);
+      border: 1px solid rgba(255, 77, 41, 0.45);
+      color: #FFFFFF;
+      border-radius: 0.85rem 0.85rem 0.2rem 0.85rem;
+    }
+  </style>
+</head>
+
+<body class="canvas-grid min-h-screen selection:bg-[#FF4D29] selection:text-white pb-24">
+
+  <!-- 1. STICKY NAVBAR -->
+  <nav class="kairo-nav sticky top-0 z-40 w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Vermilion Emblem + Wordmark -->
+      <a href="#hero" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 12C8 5 2 4 2 9.5C2 13.5 6.5 16 12 12Z" fill="#FF4D29"/>
+          <path d="M12 12C16 5 22 4 22 9.5C22 13.5 17.5 16 12 12Z" fill="#FF4D29"/>
+          <path d="M12 12C8.5 16.5 4 20 7.5 21.5C10 22.5 11.5 17.5 12 12Z" fill="#FF4D29" opacity="0.72"/>
+          <path d="M12 12C15.5 16.5 20 20 16.5 21.5C14 22.5 12.5 17.5 12 12Z" fill="#FF4D29" opacity="0.72"/>
+        </svg>
+        <span class="font-display text-2xl tracking-wide text-white">YASH<span class="text-[#FF4D29]">.</span></span>
+        <span class="hidden sm:inline-block text-[10px] font-mono text-slate-400 border-l border-white/15 pl-2.5">BUILT AS YOU SCROLL</span>
+      </a>
+
+      <!-- Center Desktop Nav Links -->
+      <div class="hidden lg:flex items-center gap-6 text-xs font-mono text-slate-300 whitespace-nowrap">
+        <a href="#showcase" class="hover:text-[#FF4D29] transition-colors">01. Projects (11)</a>
+        <a href="#under-the-hood" class="hover:text-[#FF4D29] transition-colors">02. Draft → Live</a>
+        <a href="#trajectory" class="hover:text-[#FF4D29] transition-colors">03. Credentials (5)</a>
+        <a href="#transmission" class="hover:text-[#FF4D29] transition-colors">04. Terminal</a>
+      </div>
+
+      <!-- Right Action Buttons -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="Yash-Kumar-Verma-Resume.pdf" download="Yash-Kumar-Verma-Resume.pdf"
+           class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono text-emerald-300 bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 whitespace-nowrap">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Resume PDF</span>
+        </a>
+        <a href="https://github.com/yashverma1611" target="_blank" rel="noopener noreferrer"
+           class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 whitespace-nowrap">
+          <span>GitHub</span>
+        </a>
+        <a href="#transmission" class="hidden sm:inline-flex vermilion-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold whitespace-nowrap">
+          Let's Talk →
+        </a>
+        <button id="mobileMenuToggle" type="button" onclick="toggleMobileMenu()" aria-expanded="false" aria-label="Open menu"
+                class="lg:hidden p-2 rounded-lg bg-white/5 border border-white/10 text-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobileNavDrawer" class="hidden lg:hidden border-t border-white/10 bg-[#0D0E12] px-4 py-3 space-y-2 text-xs font-mono">
+      <div class="grid grid-cols-2 gap-2">
+        <a href="#showcase" onclick="closeMobileMenu()" class="px-3 py-2 rounded-lg bg-white/5 text-slate-200">01. Projects (11)</a>
+        <a href="#under-the-hood" onclick="closeMobileMenu()" class="px-3 py-2 rounded-lg bg-white/5 text-slate-200">02. Draft → Live</a>
+        <a href="#trajectory" onclick="closeMobileMenu()" class="px-3 py-2 rounded-lg bg-white/5 text-slate-200">03. Credentials</a>
+        <a href="#transmission" onclick="closeMobileMenu()" class="px-3 py-2 rounded-lg bg-white/5 text-slate-200">04. Terminal</a>
+      </div>
+      <div class="flex flex-wrap gap-2 pt-2 border-t border-white/10">
+        <a href="Yash-Kumar-Verma-Resume.pdf" download="Yash-Kumar-Verma-Resume.pdf" class="flex-1 text-center px-3 py-2 rounded-lg bg-[#FF4D29] text-white font-bold">Download Resume PDF</a>
+        <a href="https://github.com/yashverma1611" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-white/10 text-white">GitHub</a>
+        <a href="https://www.linkedin.com/in/yash-kumar-verma-7405a4405/" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-white/10 text-cyan-300">LinkedIn</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. HERO (TWO-COLUMN ASYMMETRIC AGENT BUILD CANVAS) -->
+  <header id="hero" class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- Left Editorial Display -->
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">
+          <span class="w-2 h-2 rounded-full bg-[#FF4D29]"></span>
+          <span>YASH KUMAR VERMA · VIBE CODER &amp; CREATIVE TECHNOLOGIST · LUCKNOW, IN</span>
+        </div>
+
+        <h1 class="font-display text-white" style="font-size: clamp(2.8rem, 7.2vw, 5.4rem);">
+          IDEAS BUILT AT<br />
+          <span class="text-[#FF4D29]">AGENT VELOCITY.</span>
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+          I turn spatial GIS datasets, live REST APIs, and AI-assisted workflows into working web applications. Scroll down to watch structural wireframes assemble into live UI across all <strong class="text-white">11 builds</strong>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="#showcase" class="vermilion-btn px-5 py-3 rounded-xl text-xs font-mono font-bold inline-flex items-center gap-2">
+            <span>Inspect All 11 Builds</span>
+            <span>↓</span>
+          </a>
+          <a href="Yash-Kumar-Verma-Resume.pdf" download="Yash-Kumar-Verma-Resume.pdf"
+             class="px-5 py-3 rounded-xl text-xs font-mono font-bold text-white bg-white/5 hover:bg-white/10 border border-white/15 inline-flex items-center gap-2">
+            <span>Download Resume (PDF)</span>
+          </a>
+          <button type="button" onclick="instantBuildAll()" id="heroSkipAnimBtn"
+                  class="px-4 py-3 rounded-xl text-xs font-mono text-cyan-300 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30">
+            Instant Mode ⚡
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Live Agent Frame Telemetry Module -->
+      <div class="lg:col-span-5" data-build-node data-build-label="HERO_CANVAS" data-build-state="built">
+        <div class="relative rounded-2xl bg-[#111216] border border-cyan-400/50 p-5 shadow-2xl">
+          <div class="figma-dim-badge" style="top:-12px; left:14px;">YASH_PORTFOLIO.FIG · 11 PROJECTS</div>
+          <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-4 text-[11px] font-mono text-slate-400">
+            <span>SYSTEM TELEMETRY // 2026</span>
+            <span class="text-emerald-400 font-bold">● VERIFIED OUTPUT</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mb-4">
+            <div class="p-3.5 rounded-xl bg-black/50 border border-white/10">
+              <div class="font-display text-4xl text-white">15K+</div>
+              <div class="text-[10px] font-mono text-slate-400 uppercase mt-1">QGIS Buildings Audited</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-black/50 border border-white/10">
+              <div class="font-display text-4xl text-[#FF4D29]">11</div>
+              <div class="text-[10px] font-mono text-slate-400 uppercase mt-1">Shipped Web Builds</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-black/50 border border-white/10">
+              <div class="font-display text-4xl text-cyan-400">95%</div>
+              <div class="text-[10px] font-mono text-slate-400 uppercase mt-1">UNICEF AI Honors</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-black/50 border border-white/10">
+              <div class="font-display text-4xl text-emerald-400">05</div>
+              <div class="text-[10px] font-mono text-slate-400 uppercase mt-1">Signed PDF Certs</div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between text-[11px] font-mono bg-white/5 border border-white/10 rounded-xl px-3.5 py-2.5 text-slate-300">
+            <span>Base: City College (BCA), Lucknow</span>
+            <a href="#under-the-hood" class="text-[#FF4D29] font-bold hover:underline">Slider ↓</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. SECTION 01: FILTERABLE PROJECTS GRID (SCROLL-BUILT) -->
+  <section id="showcase" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8" data-build-node data-build-label="SEC_01 // SELECTED_BUILDS" data-build-state="wireframe">
+      <div class="figma-frame"><span class="figma-handle tl"></span><span class="figma-handle tr"></span><span class="figma-handle bl"></span><span class="figma-handle br"></span><span class="figma-dim-badge">01_HEADER</span></div>
+      <div>
+        <div class="text-[11px] font-mono text-[#FF4D29] uppercase tracking-widest mb-2">01 / SELECTED &amp; SHIPPED BUILDS</div>
+        <h2 class="font-display text-white" style="font-size: clamp(2.2rem, 5vw, 3.8rem);">
+          WORK THAT <span class="text-[#FF4D29]">RUNS LIVE.</span>
+        </h2>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-400">
+        <span>4 Flagships + 7 Full-Stack / UI Prototypes</span>
+        <span class="text-white font-bold">ALL 11 PROJECTS →</span>
+      </div>
+    </div>
+
+    <!-- Filter Tabs & Inline Search -->
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-3 mb-8">
+      <div class="flex flex-wrap items-center gap-5 text-xs font-mono" role="tablist" aria-label="Filter projects">
+        <button type="button" onclick="setProjectFilter('all')" id="tab-all" class="tab-btn active font-bold">All (11)</button>
+        <button type="button" onclick="setProjectFilter('flagship')" id="tab-flagship" class="tab-btn">Flagships (4)</button>
+        <button type="button" onclick="setProjectFilter('ai-spatial')" id="tab-ai-spatial" class="tab-btn">AI &amp; Spatial (3)</button>
+        <button type="button" onclick="setProjectFilter('event-qr')" id="tab-event-qr" class="tab-btn">QR &amp; Events (2)</button>
+        <button type="button" onclick="setProjectFilter('fullstack')" id="tab-fullstack" class="tab-btn">Full-Stack &amp; UI (8)</button>
+      </div>
+
+      <div class="w-full md:w-72">
+        <input id="projectSearchInput" type="search" oninput="renderProjectsGrid()" placeholder="Filter by title, GIS, API, Flask..."
+               aria-label="Search projects"
+               class="w-full bg-[#111216] border border-white/15 focus:border-[#FF4D29] rounded-xl px-3.5 py-2 text-xs font-mono text-white placeholder-slate-500 focus:outline-none" />
+      </div>
+    </div>
+
+    <!-- Rendered Grid (01 - 11 cards rendered dynamically so all filters stay synced) -->
+    <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- 4. SECTION 02: MONOCHROME TOOL & STACK RIBBON -->
+  <section id="stack" class="border-y border-white/10 bg-[#0D0E12] py-10 px-4 sm:px-6" data-build-node data-build-label="TOOLS_BAR" data-build-state="wireframe">
+    <div class="figma-frame"><span class="figma-handle tl"></span><span class="figma-handle tr"></span><span class="figma-handle bl"></span><span class="figma-handle br"></span><span class="figma-dim-badge">STACK_STRIP</span></div>
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6 text-[11px] font-mono text-slate-400 uppercase tracking-wider">
+        <span>02 / DEMOABLE TOOLS POWERING THESE BUILDS</span>
+        <span class="text-slate-500">NO FAKE BADGES · MATCHES RUNNING CODE</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3 text-xs font-mono text-slate-200">
+        <div class="px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-center">QGIS / PyQGIS</div>
+        <div class="px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-center">Leaflet.js Maps</div>
+        <div class="px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-center">Open-Meteo API</div>
+        <div class="px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-center">HTML5 / Tailwind</div>
+        <div class="px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-center">JavaScript / Chart.js</div>
+        <div class="px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-center">Python / Flask / SQLite</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SECTION 03: INTERACTIVE WIREFRAME-TO-LIVE COMPARISON SLIDER (UNDER THE HOOD) -->
+  <section id="under-the-hood" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center" data-build-node data-build-label="UNDER_THE_HOOD" data-build-state="wireframe">
+      <div class="figma-frame"><span class="figma-handle tl"></span><span class="figma-handle tr"></span><span class="figma-handle bl"></span><span class="figma-handle br"></span><span class="figma-dim-badge">SPLIT_INSPECTOR</span></div>
+
+      <!-- Left Copy & Flagship Switcher -->
+      <div class="lg:col-span-5 space-y-5">
+        <div class="text-[11px] font-mono text-slate-400 uppercase tracking-widest">03 / UNDER THE HOOD</div>
+        <h2 class="font-display" style="font-size: clamp(2.5rem, 5.5vw, 4.2rem);">
+          <span class="block text-white">FROM WIREFRAME.</span>
+          <span class="block text-[#FF4D29]">TO LIVE UI.</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          Every shipped flagship starts as a structural greyscale blueprint and gets built component by component. Drag the vermilion handle to compare the wireframe architecture against the live application UI.
+        </p>
+
+        <!-- Flagship Switcher Pills -->
+        <div class="flex flex-wrap gap-2 text-[11px] font-mono" id="compareSwitcher">
+          <button type="button" onclick="selectCompareProject('flood')" data-cmp="flood" class="cmp-pill px-3 py-1.5 rounded-lg bg-[#FF4D29] text-white font-bold">01. Flood DSS</button>
+          <button type="button" onclick="selectCompareProject('aqi')" data-cmp="aqi" class="cmp-pill px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300">02. VayuWeather</button>
+          <button type="button" onclick="selectCompareProject('drishti')" data-cmp="drishti" class="cmp-pill px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300">03. Drishti AI</button>
+          <button type="button" onclick="selectCompareProject('eventpass')" data-cmp="eventpass" class="cmp-pill px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300">04. EventPass</button>
+        </div>
+
+        <div class="pt-3 border-t border-white/10 text-[11px] font-mono text-slate-400 flex items-center justify-between gap-2">
+          <span id="compareMetaLabel">LUCKNOW FLOOD DSS · SPATIAL GIS / 2026</span>
+          <a id="compareLiveLink" href="https://yashverma1611.github.io/Lucknow-Flood-Portal/" target="_blank" rel="noopener noreferrer" class="text-[#FF4D29] font-bold hover:underline">Open Live ↗</a>
+        </div>
+      </div>
+
+      <!-- Right Draggable Before/After Slider -->
+      <div class="lg:col-span-7">
+        <div id="compareContainer" class="compare-container shadow-2xl" style="--split: 52%;"
+             role="slider" tabindex="0" aria-label="Drag to compare wireframe blueprint and live UI"
+             aria-valuemin="8" aria-valuemax="92" aria-valuenow="52">
+          <!-- Bottom Layer: Live Rendered Screenshot -->
+          <img id="compareLiveImg" src="assets/previews/flood-dss.png" alt="Live shipped flagship application UI" class="w-full h-full object-cover object-top" />
+          <div class="absolute top-3 right-3 px-2.5 py-1 rounded bg-black/80 border border-white/15 text-[10px] font-mono text-emerald-300 z-10 pointer-events-none">LIVE SHIPPED UI</div>
+
+          <!-- Top Clipped Layer: Low-Fi Greyscale Wireframe Blueprint -->
+          <div class="compare-wireframe-layer p-4 sm:p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between border-b border-white/15 pb-3 mb-4">
+                <div class="flex items-center gap-2">
+                  <div class="w-6 h-6 rounded border border-dashed border-slate-500"></div>
+                  <div class="w-36 h-3 rounded bg-slate-700/70"></div>
+                </div>
+                <span class="px-2 py-0.5 rounded bg-slate-800 border border-white/15 text-[10px] font-mono text-slate-300">LOW-FI WIREFRAME</span>
+              </div>
+              <div class="grid grid-cols-12 gap-3">
+                <div class="col-span-4 space-y-2.5 text-[9px] font-mono text-slate-400">
+                  <div class="h-8 rounded border border-dashed border-slate-600 bg-slate-800/40 px-2 flex items-center">NAV_BAR</div>
+                  <div class="h-14 rounded border border-dashed border-slate-600 bg-slate-800/40 px-2 py-1.5">LAYER_TREE</div>
+                  <div class="h-24 rounded border border-dashed border-slate-600 bg-slate-800/40 px-2 py-1.5">KPI_METRICS</div>
+                </div>
+                <div class="col-span-8 rounded-lg border border-dashed border-slate-500 bg-slate-900/50 h-48 flex flex-col items-center justify-center p-4 text-center">
+                  <div class="text-[11px] font-mono text-slate-300">[ WIREFRAME VIEWPORT ]</div>
+                  <div id="compareWireframeNote" class="text-[10px] font-mono text-slate-400 mt-1">Layer controls + primary data viewport skeleton</div>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between text-[10px] font-mono text-slate-500 border-t border-white/10 pt-2">
+              <span>DRAFT SPEC // EPSG / DOM TREE</span>
+              <span>DRAG →</span>
+            </div>
+          </div>
+
+          <div class="compare-divider"></div>
+          <div class="compare-handle" aria-hidden="true">‹ ›</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SECTION 04: CREDENTIALS & ACADEMIC FOUNDATION -->
+  <section id="trajectory" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8" data-build-node data-build-label="CREDENTIALS_PROOF" data-build-state="wireframe">
+      <div class="figma-frame"><span class="figma-handle tl"></span><span class="figma-handle tr"></span><span class="figma-handle bl"></span><span class="figma-handle br"></span><span class="figma-dim-badge">VERIFIED_TIMELINE</span></div>
+
+      <!-- Credentials (5 Signed PDFs) -->
+      <div class="lg:col-span-7 space-y-4">
+        <div>
+          <span class="text-[11px] font-mono text-[#FF4D29] uppercase tracking-widest">04 / VERIFIED EXPERIENCE &amp; CERTIFICATES</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-white mt-1">Field Work &amp; Credentials.</h2>
+        </div>
+
+        <div class="space-y-3">
+          <div class="p-4 rounded-xl bg-[#111216] border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-mono text-[#FF4D29] font-bold">JUL – AUG 2026 · AIRCODE TECHNOLOGIES</span>
+              <h3 class="text-base font-bold text-white">GIS Trainee — 15,000+ Building Polygons Audited</h3>
+              <p class="text-xs text-slate-400">Digitized building vectors in QGIS and normalized urban attribute schemas.</p>
+            </div>
+            <button type="button" onclick="openCertificateModal('aircode')" class="px-3 py-1.5 rounded-lg bg-[#FF4D29]/15 border border-[#FF4D29]/40 text-[#FF4D29] text-xs font-mono font-bold shrink-0 self-start sm:self-center">View PDF ↗</button>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#111216] border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-mono text-cyan-400 font-bold">JUL 2026 · FORAGE CODE: aoR769CTBDftiRbAN</span>
+              <h3 class="text-base font-bold text-white">Tata — GenAI Powered Data Analytics Simulation</h3>
+              <p class="text-xs text-slate-400">Risk profiling, delinquency predictions, and GenAI collections briefs.</p>
+            </div>
+            <button type="button" onclick="openCertificateModal('tata')" class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/15 text-slate-200 text-xs font-mono shrink-0 self-start sm:self-center">Verify ↗</button>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#111216] border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-mono text-purple-300 font-bold">JUN 2026 · FORAGE CODE: pMSNqEi8PTyrND7TJ</span>
+              <h3 class="text-base font-bold text-white">Deloitte — Data Analytics Job Simulation</h3>
+              <p class="text-xs text-slate-400">Structured financial datasets and executive dashboard insights.</p>
+            </div>
+            <button type="button" onclick="openCertificateModal('deloitte')" class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/15 text-slate-200 text-xs font-mono shrink-0 self-start sm:self-center">Verify ↗</button>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#111216] border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-mono text-amber-300 font-bold">JUN 2026 · FORAGE CODE: iAnSKycqZ6qCP4QM4</span>
+              <h3 class="text-base font-bold text-white">Mastercard — Cybersecurity Job Simulation</h3>
+              <p class="text-xs text-slate-400">Designed phishing simulations and analyzed phishing telemetry.</p>
+            </div>
+            <button type="button" onclick="openCertificateModal('mastercard')" class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/15 text-slate-200 text-xs font-mono shrink-0 self-start sm:self-center">Verify ↗</button>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#111216] border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-mono text-emerald-400 font-bold">MAR 2026 · YUWAAH! &amp; UNICEF · 95% SCORE</span>
+              <h3 class="text-base font-bold text-white">Digital Productivity with AI</h3>
+              <p class="text-xs text-slate-400">Prompt workflows, AI synthesis, and practical digital productivity.</p>
+            </div>
+            <button type="button" onclick="openCertificateModal('unicef')" class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/15 text-slate-200 text-xs font-mono shrink-0 self-start sm:self-center">Verify ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education Column -->
+      <div class="lg:col-span-5 space-y-4">
+        <div>
+          <span class="text-[11px] font-mono text-cyan-400 uppercase tracking-widest">ACADEMIC BASELINE</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-white mt-1">Education.</h2>
+        </div>
+
+        <div class="p-5 rounded-xl bg-[#111216] border border-white/10 space-y-4">
+          <div class="border-b border-white/10 pb-3.5">
+            <div class="flex items-center justify-between text-[10px] font-mono text-[#FF4D29] font-bold mb-1">
+              <span>CURRENT DEGREE</span>
+              <span>2025 – 2028</span>
+            </div>
+            <h3 class="text-base font-bold text-white">Bachelor of Computer Applications (BCA)</h3>
+            <p class="text-xs text-slate-400 mt-1">City College of Management, Lucknow</p>
+          </div>
+
+          <div class="border-b border-white/10 pb-3.5">
+            <div class="flex items-center justify-between text-[10px] font-mono text-slate-400 mb-1">
+              <span>SENIOR SECONDARY (12TH)</span>
+              <span>2024 – 2025</span>
+            </div>
+            <h3 class="text-base font-bold text-white">Science Stream (PCB)</h3>
+            <p class="text-xs text-slate-400 mt-1">Mahavir Inter College, Aliganj, Lucknow</p>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-[10px] font-mono text-slate-400 mb-1">
+              <span>HIGH SCHOOL (10TH)</span>
+              <span>2022 – 2023</span>
+            </div>
+            <h3 class="text-base font-bold text-white">Secondary Curriculum</h3>
+            <p class="text-xs text-slate-400 mt-1">Mahavir Inter College, Aliganj, Lucknow</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SECTION 05: INTERACTIVE TERMINAL + DIRECT DISPATCH -->
+  <section id="transmission" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/10">
+    <div class="mb-8">
+      <span class="text-[11px] font-mono text-[#FF4D29] uppercase tracking-widest">05 / COMMAND TERMINAL &amp; DISPATCH</span>
+      <h2 class="font-display text-4xl sm:text-5xl text-white mt-1">Start a Build or Hire.</h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start" data-build-node data-build-label="DISPATCH_MODULE" data-build-state="wireframe">
+      <div class="figma-frame"><span class="figma-handle tl"></span><span class="figma-handle tr"></span><span class="figma-handle bl"></span><span class="figma-handle br"></span><span class="figma-dim-badge">TERMINAL_FORM</span></div>
+
+      <!-- Terminal -->
+      <div class="rounded-2xl bg-[#0C0D11] border border-white/15 p-5 font-mono text-xs shadow-2xl">
+        <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/10 text-slate-400">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#FF4D29]"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span class="ml-1 text-slate-200">bash — yash-vibe-shell</span>
+          </div>
+          <span class="text-[10px]">TYPE &quot;help&quot;</span>
+        </div>
+
+        <div id="terminalBody" class="h-60 overflow-y-auto space-y-2 mb-3 text-slate-300">
+          <div class="text-[#FF4D29] font-bold">YASH VERMA SCROLL-BUILT SHELL READY.</div>
+          <div class="text-slate-400">Try <span class="text-white">projects</span>, <span class="text-white">certs</span>, <span class="text-white">skills</span>, or <span class="text-white">sudo hire</span>.</div>
+        </div>
+
+        <form onsubmit="handleTerminalCommand(event)" class="flex items-center gap-2 border-t border-white/10 pt-3">
+          <span class="text-[#FF4D29] font-bold shrink-0">guest@yash:~$</span>
+          <input type="text" id="terminalInput" placeholder="type 'projects'..." autocomplete="off"
+                 class="flex-1 bg-transparent text-white focus:outline-none min-w-0 placeholder-slate-600" />
+          <button type="submit" class="px-3 py-1 rounded bg-white/10 hover:bg-white/20 text-white text-[10px] shrink-0">RUN</button>
+        </form>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="rounded-2xl bg-[#111216] border border-white/15 p-6 shadow-2xl">
+        <h3 class="text-lg font-bold text-white mb-1">Direct Message</h3>
+        <p class="text-xs text-slate-400 font-mono mb-4">Vibe Coder, Creative Technologist, Frontend Prototype, or GIS/Data roles.</p>
+
+        <form id="directContactForm" onsubmit="handleContactSubmit(event)" class="space-y-3.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="contactName" class="block text-[11px] font-mono text-slate-400 mb-1 uppercase">Name / Company</label>
+              <input type="text" id="contactName" required placeholder="Hiring Lead"
+                     class="w-full bg-black/50 border border-white/10 focus:border-[#FF4D29] rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none" />
+            </div>
+            <div>
+              <label for="contactEmail" class="block text-[11px] font-mono text-slate-400 mb-1 uppercase">Email</label>
+              <input type="email" id="contactEmail" required placeholder="you@company.com"
+                     class="w-full bg-black/50 border border-white/10 focus:border-[#FF4D29] rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label for="contactMessage" class="block text-[11px] font-mono text-slate-400 mb-1 uppercase">Brief</label>
+            <textarea id="contactMessage" rows="3" required placeholder="Project or role details..."
+                      class="w-full bg-black/50 border border-white/10 focus:border-[#FF4D29] rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none"></textarea>
+          </div>
+          <div id="contactFeedback" class="hidden rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-3.5 py-2.5 text-xs text-emerald-200 font-mono"></div>
+          <button type="submit" class="vermilion-btn w-full py-3 rounded-xl font-mono font-bold text-xs uppercase tracking-wider">
+            Dispatch Direct Message →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#07080A] py-10 px-4 sm:px-6 mb-10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-mono text-center md:text-left">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#FF4D29]"></span>
+        <span class="text-slate-200">YASH KUMAR VERMA · VIBE CODER &amp; CREATIVE TECHNOLOGIST · LUCKNOW, INDIA</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="Yash-Kumar-Verma-Resume.pdf" download="Yash-Kumar-Verma-Resume.pdf" class="text-emerald-300 hover:text-white">Resume PDF</a>
+        <a href="https://github.com/yashverma1611" target="_blank" rel="noopener noreferrer" class="hover:text-white">GitHub</a>
+        <a href="https://www.linkedin.com/in/yash-kumar-verma-7405a4405/" target="_blank" rel="noopener noreferrer" class="hover:text-white">LinkedIn</a>
+        <a href="mailto:90yashkumar@gmail.com" class="hover:text-white">90yashkumar@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING 24x7 OPEN-SOURCE AI ASSISTANT & RECRUITER CHALLENGE BOT -->
+  <div id="yashAiLauncherWrap">
+    <div id="yashAiTeaser" class="yash-ai-teaser hidden" role="status">
+      <div class="flex items-start justify-between gap-2 mb-1">
+        <span class="text-[10px] font-mono text-cyan-300 font-bold tracking-wider">KAIRO AI · YASH'S TWIN</span>
+        <button type="button" onclick="dismissAiTeaser()" aria-label="Dismiss AI intro" class="text-slate-400 hover:text-white text-xs leading-none">✕</button>
+      </div>
+      <button type="button" onclick="openAiChat()" class="text-left text-[11px] text-slate-200 leading-relaxed hover:text-white">
+        Hey! I'm Kairo — Yash's open-source AI assistant. Ask anything about these 11 builds or drop a hiring challenge →
+      </button>
+    </div>
+
+    <button id="yashAiFab" type="button" onclick="toggleAiChat()" aria-expanded="false" aria-controls="yashAiPanel" class="yash-ai-fab">
+      <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+      <span>Ask Yash AI</span>
+    </button>
+  </div>
+
+  <aside id="yashAiPanel" class="hidden" role="dialog" aria-label="Kairo AI Assistant & Recruiter Challenge Bot">
+    <!-- Chat Header -->
+    <div class="px-4 py-3 border-b border-white/10 bg-[#0D0E12] flex items-center justify-between gap-2">
+      <div class="min-w-0">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+          <span class="text-xs font-mono font-bold text-white truncate">KAIRO AI · YASH'S TWIN</span>
+        </div>
+        <div id="yashAiBrainStatus" class="text-[10px] font-mono text-cyan-300 mt-0.5 truncate">24×7 OPEN-SOURCE LLM · READY</div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0 text-[10px] font-mono">
+        <button type="button" onclick="startChallengeIntake()" class="px-2 py-1 rounded-lg bg-[#FF4D29]/15 border border-[#FF4D29]/45 text-[#FF4D29] hover:bg-[#FF4D29] hover:text-white font-bold">
+          + Challenge
+        </button>
+        <button type="button" onclick="toggleAiChat(false)" aria-label="Close AI chat" class="px-2 py-1 rounded-lg bg-white/10 text-slate-300 hover:text-white">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- Scrollable Chat Thread -->
+    <div id="yashAiMessages" class="flex-1 overflow-y-auto p-3.5 space-y-3 text-xs leading-relaxed"></div>
+
+    <!-- Quick Action Prompt Chips -->
+    <div class="px-3.5 py-2 border-t border-white/10 bg-[#0D0E12] flex flex-wrap gap-1.5 text-[10px] font-mono">
+      <button type="button" onclick="startChallengeIntake()" class="px-2.5 py-1 rounded-lg bg-[#FF4D29] text-white font-bold">🎯 Send Challenge</button>
+      <button type="button" onclick="sendQuickAiPrompt('Who are you and what can you do?')" class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300 hover:text-white">About You</button>
+      <button type="button" onclick="sendQuickAiPrompt('Which flagship build should a recruiter test first?')" class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300 hover:text-white">Best Flagships</button>
+      <button type="button" onclick="sendQuickAiPrompt('What real APIs and GIS skills does Yash have?')" class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300 hover:text-white">Skills &amp; APIs</button>
+    </div>
+
+    <!-- Input Composer -->
+    <form id="yashAiForm" onsubmit="handleAiChatSubmit(event)" class="p-3 border-t border-white/10 bg-[#090A0D]">
+      <div class="flex items-center gap-2">
+        <input id="yashAiInput" type="text" autocomplete="off"
+               placeholder="Ask anything or assign a recruiter task..."
+               class="flex-1 min-w-0 bg-[#111216] border border-white/15 focus:border-[#22D3EE] rounded-xl px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none" />
+        <button id="yashAiSendBtn" type="submit" class="px-3.5 py-2 rounded-xl bg-[#FF4D29] text-white text-xs font-mono font-bold shrink-0">
+          Send
+        </button>
+      </div>
+      <div class="text-[9px] font-mono text-slate-500 mt-1.5 flex items-center justify-between gap-2">
+        <span class="truncate">Open-source CORS AI + built-in brain</span>
+        <span class="shrink-0 whitespace-nowrap">Esc to close</span>
+      </div>
+    </form>
+  </aside>
+
+  <!-- MODAL: CASE STUDY & CERTIFICATE INSPECTOR -->
+  <div id="certModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-xl hidden flex items-center justify-center p-4"
+       onclick="if(event.target === this) closeCertificateModal()">
+    <div class="bg-[#111216] border border-white/20 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative overflow-y-auto max-h-[90vh]">
+      <button type="button" onclick="closeCertificateModal()" aria-label="Close modal" class="sticky top-0 float-right text-slate-300 hover:text-white px-2.5 py-1 rounded-lg bg-white/10 border border-white/10">✕</button>
+      <div id="certModalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuToggle');
+      const open = drawer.classList.toggle('hidden') === false;
+      if (btn) btn.setAttribute('aria-expanded', String(open));
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuToggle');
+      if (drawer) drawer.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    // SINGLE SOURCE OF TRUTH: ALL 11 PROJECTS
+    const PROJECTS = [
+      {
+        num: "01",
+        key: "flood",
+        title: "Lucknow Flood DSS",
+        domain: "SPATIAL GIS · FLAGSHIP",
+        categories: ["flagship", "ai-spatial"],
+        stack: ["HTML/Tailwind/JS", "Leaflet.js", "QGIS", "PyQGIS"],
+        summary: "Interactive Leaflet inundation portal with toggleable hazard layers, hospital/shelter markers, pump dispatch simulation, and evacuation routing.",
+        screenshot: "assets/previews/flood-dss.png",
+        liveUrl: "https://yashverma1611.github.io/Lucknow-Flood-Portal/",
+        repoUrl: "https://github.com/yashverma1611/Lucknow-Flood-Portal",
+        problem: "Flood responders need hazardous catchments, relief shelters, and routing visible together inside one fast browser tool.",
+        built: "Interactive Leaflet portal, vector fallback renderer, shelter inspection popups, and repo PyQGIS terrain scripts.",
+        hardProblem: "Keeping 375px mobile map drawers responsive while providing an offline SVG basin map when tile CDNs fail.",
+        nextStep: "Stream real-time Gomti river gauge feeds and QGIS-exported catchment GeoJSON overlays."
+      },
+      {
+        num: "02",
+        key: "aqi",
+        title: "VayuWeather & AQI Live",
+        domain: "LIVE OPEN-METEO API · FLAGSHIP",
+        categories: ["flagship", "ai-spatial"],
+        stack: ["Open-Meteo API", "HTML/JS", "Chart.js", "Streamlit (Repo)"],
+        summary: "Live city search querying Open-Meteo coordinates, temperature, UV index, and PM2.5 streams with Chart.js forecasts and offline fallback snapshots.",
+        screenshot: "assets/previews/weather-aqi.png",
+        liveUrl: "https://yashverma1611.github.io/weather-AQI-analytics/",
+        repoUrl: "https://github.com/yashverma1611/weather-AQI-analytics",
+        problem: "Static weather templates mislead recruiters when cities return hardcoded numbers or crash offline.",
+        built: "Live geocoding search, nullish 0°C/code-0 handling, Chart.js 7-day trends, and honest offline fallback alerts.",
+        hardProblem: "Preserving 0°C values cleanly and wrapping wide multi-city tables cleanly inside 375px viewports.",
+        nextStep: "Add city pin watchlists in localStorage and hourly PM2.5 alert thresholds."
+      },
+      {
+        num: "03",
+        key: "drishti",
+        title: "Drishti Saathi Edge AI",
+        domain: "EDGE VISION PWA · FLAGSHIP",
+        categories: ["flagship", "ai-spatial"],
+        stack: ["Canvas API", "Web Speech API", "TF.js COCO-SSD", "PWA"],
+        summary: "Voice-guided low-vision assistive companion running client-side TensorFlow.js object cues and pinhole/contrast optical calibration modes.",
+        screenshot: "assets/previews/drishti-saathi.png",
+        liveUrl: "https://yashverma1611.github.io/drishti-saathi/",
+        repoUrl: "https://github.com/yashverma1611/drishti-saathi",
+        problem: "Assistive navigation apps stall on weak networks if every object check needs a cloud server.",
+        built: "Hands-free voice interface, optical Canvas contrast filters, and browser-based TensorFlow.js COCO-SSD cues.",
+        hardProblem: "Preventing Web Speech utterance queue backlog while preserving pinch-zoom accessibility.",
+        nextStep: "Add dual Hindi/English voice command toggling and client-side OCR readout."
+      },
+      {
+        num: "04",
+        key: "eventpass",
+        title: "EventPass QR Gatekeeper",
+        domain: "TICKETING & QR · FLAGSHIP",
+        categories: ["flagship", "event-qr", "fullstack"],
+        stack: ["HTML/Tailwind/JS", "Canvas QR", "Flask + SQLite (Repo)"],
+        summary: "Campus pass issuer generating deterministic Canvas QR tickets with live gate check-in flow and a Render-ready Flask + SQLite backend in the repo.",
+        screenshot: "assets/previews/eventpass.png",
+        liveUrl: "https://yashverma1611.github.io/eventpass-flask/",
+        repoUrl: "https://github.com/yashverma1611/eventpass-flask",
+        problem: "Campus check-ins break down when passes aren't verified instantaneously or depend on third-party QR servers.",
+        built: "Left-rail organizer console, deterministic Canvas QR engine, gate admissions view, plus Flask/SQLite & Procfile.",
+        hardProblem: "Generating offline-guaranteed QR matrices on Canvas and eliminating mobile sidebar overflow at 375px.",
+        nextStep: "Connect hosted Render Flask endpoints for live multi-device camera gate syncing."
+      },
+      {
+        num: "05",
+        key: "qrentry",
+        title: "QR Entry Attendance System",
+        domain: "ATTENDANCE & FLASK",
+        categories: ["event-qr", "fullstack"],
+        stack: ["HTML/Tailwind/JS", "Flask", "SQLite", "html5-qrcode"],
+        summary: "Real-time event attendance dashboard and scanner admin portal paired with Excel attendance export and Render Python deployment config.",
+        screenshot: "assets/previews/qr-entry.png",
+        liveUrl: "https://yashverma1611.github.io/qr-entry-system/",
+        repoUrl: "https://github.com/yashverma1611/qr-entry-system",
+        problem: "Batch admissions require live turnout tracking and duplicate check-in protection.",
+        built: "Multi-tab attendance UI, Excel sheet exporter scripts, and SQLite scanner routes.",
+        hardProblem: "Keeping static relative stylesheet links working seamlessly alongside Flask routes.",
+        nextStep: "Connect hosted PostgreSQL persistence for concurrent multi-gate scanning."
+      },
+      {
+        num: "06",
+        key: "pwanalyzer",
+        title: "Password Security Analyzer",
+        domain: "CLIENT-SIDE SECURITY",
+        categories: ["fullstack"],
+        stack: ["HTML5", "CSS3", "JavaScript", "Web Crypto API"],
+        summary: "Client-side Shannon entropy calculator, crack-time estimator, and Web Crypto 16-char strong password generator with optional PIN-locked history.",
+        screenshot: "assets/previews/password-analyzer.png",
+        liveUrl: "https://yashverma1611.github.io/Password_security_Analyzer/",
+        repoUrl: "https://github.com/yashverma1611/Password_security_Analyzer",
+        problem: "Testing password strength online risks sending sensitive secrets over remote APIs.",
+        built: "Zero-network entropy evaluator, crypto.getRandomValues generator, XSS-escaped history modal, and dark/light themes.",
+        hardProblem: "Removing hardcoded PIN defaults and replacing browser alerts with clean inline toast status.",
+        nextStep: "Add opt-in k-anonymity range check against breached prefix hashes."
+      },
+      {
+        num: "07",
+        key: "shopease",
+        title: "ShopEase Storefront",
+        domain: "E-COMMERCE PROTOTYPE",
+        categories: ["fullstack"],
+        stack: ["HTML/Tailwind/JS", "Java 17 & Spring Boot 3 (Repo)"],
+        summary: "Storefront prototype featuring reconciled GST invoices, promo calculation, order lookup modal, 1-click admin view, and Spring Boot source in repo.",
+        screenshot: "assets/previews/shopease.png",
+        liveUrl: "https://yashverma1611.github.io/ShopEase-E-Commerce-Platform/",
+        repoUrl: "https://github.com/yashverma1611/ShopEase-E-Commerce-Platform",
+        problem: "Demo stores often fail recruiter trust when line-item order totals don't add up.",
+        built: "Cart & coupon calculation engine, printable `#invoiceModal`, inline tracker modal, and Spring Boot backend entities.",
+        hardProblem: "Reconciling seeded order totals with taxable 18% GST invoices and fixing button wrapping.",
+        nextStep: "Deploy the Spring Boot REST API to back live cart persistence."
+      },
+      {
+        num: "08",
+        key: "medicare",
+        title: "MediCare OPD & Tele-Consult",
+        domain: "HEALTHCARE PROTOTYPE",
+        categories: ["fullstack"],
+        stack: ["HTML/Tailwind/JS Prototype"],
+        summary: "Clinical scheduling UI with working department filters, OPD queue views, EHR history panel, and printable consultation bills.",
+        screenshot: "assets/previews/medicare.png",
+        liveUrl: "https://yashverma1611.github.io/medicare-healthcare/",
+        repoUrl: "https://github.com/yashverma1611/medicare-healthcare",
+        problem: "Multi-specialty booking interfaces lose usability when specialty resets and mobile tables break.",
+        built: "Department specialty filtering, unique doctor avatars, EHR patient timeline, and billing views.",
+        hardProblem: "Synchronizing patient booking state with the Doctor OPD console inside one clean static preview.",
+        nextStep: "Back appointment slots with a clinic REST API and FHIR-style schema."
+      },
+      {
+        num: "09",
+        key: "servicemate",
+        title: "ServiceMate Dispatch",
+        domain: "HOME SERVICES UI",
+        categories: ["fullstack"],
+        stack: ["HTML/Tailwind/JS Prototype", "Django (Repo)"],
+        summary: "On-demand service dispatch UI featuring category search, start-work OTP flow, technician queue views, and Django backend source in repo.",
+        screenshot: "assets/previews/servicemate.png",
+        liveUrl: "https://yashverma1611.github.io/servicemate/",
+        repoUrl: "https://github.com/yashverma1611/servicemate",
+        problem: "Service booking marketplaces must align advertised base pricing with category search results.",
+        built: "Category & keyword filtering, inline pricing editor modal, OTP check flow, and Django models in repo.",
+        hardProblem: "Fixing broken image states with CSS fallbacks and keyboard-accessible review modals.",
+        nextStep: "Wire WebSocket technician status broadcasts from Django Channels."
+      },
+      {
+        num: "10",
+        key: "javabank",
+        title: "JavaBank Core Simulator",
+        domain: "CORE BANKING LEDGER",
+        categories: ["fullstack"],
+        stack: ["HTML/Tailwind/JS Prototype", "Canvas UPI QR", "Java 17 (Repo)"],
+        summary: "Multi-account ledger prototype with atomic transfers, Canvas UPI QR modal, 3-strike PIN freeze rules, and matching Java 17 OOP classes in repo.",
+        screenshot: "assets/previews/javabank.png",
+        liveUrl: "https://yashverma1611.github.io/javabank-simulator/",
+        repoUrl: "https://github.com/yashverma1611/javabank-simulator",
+        problem: "Banking demos fail quickly when seeded balances don't match ledger history or external QR images fail.",
+        built: "Two-phase internal transfers, offline Canvas QR generation (`drawQrToCanvas`), and Java OOP classes.",
+        hardProblem: "Replacing external QR image APIs and Pro icon gaps cleanly across both desktop and 375px mobile.",
+        nextStep: "Expose Java ledger classes via REST with relational transaction locking."
+      },
+      {
+        num: "11",
+        key: "educore",
+        title: "EduCore Campus Portal",
+        domain: "TRI-PORTAL ERP UI",
+        categories: ["fullstack"],
+        stack: ["HTML/Tailwind/JS Prototype", "Java Swing & SQLite (Repo)"],
+        summary: "Student, Faculty, and Admin portal prototype with 1-click guest entry, fee QR workflow, and Java Swing + SQLite source in repo.",
+        screenshot: "assets/previews/educore-sms.png",
+        liveUrl: "https://yashverma1611.github.io/student-management-system/",
+        repoUrl: "https://github.com/yashverma1611/student-management-system",
+        problem: "Recruiters skip role-based ERP apps when greeted by a login wall requiring hidden credentials.",
+        built: "1-click Student / Faculty / Admin instant demo switches, fee QR modal, and Java + SQLite schema.",
+        hardProblem: "Eliminating visible hardcoded admin passwords while keeping every portal inspectable in 1 click.",
+        nextStep: "Add bulk CSV student roster onboarding and server-verified JWT roles."
+      }
+    ];
+
+    const certificates = {
+      aircode: {
+        title: "Experience Certificate — GIS Trainee",
+        issuer: "Aircode Technologies Pvt. Ltd.",
+        date: "September 04, 2026 (Tenure: Jul 01 – Aug 31, 2026)",
+        badge: "VERIFIED INDUSTRY TRAINING",
+        pdfUrl: "training certificate.pdf",
+        signatory: "Abhijeet Singh (Director, ACTPL)",
+        codes: "TAN: LKNA10813F | PAN: AAPCA4409D | Indira Nagar, Lucknow",
+        tasks: ["Digitized and structured 15,000+ building polygons in QGIS", "Normalized height, roof geometry, and occupancy schemas", "Completed 6-week field GIS auditing as Trainee"]
+      },
+      tata: {
+        title: "GenAI Powered Data Analytics Job Simulation",
+        issuer: "Tata Consultancy Services (via Forage)",
+        date: "July 28, 2026",
+        badge: "VERIFIED FORAGE SIMULATION",
+        pdfUrl: "tata.pdf",
+        signatory: "Tom Brunskill (Co-Founder of Forage)",
+        codes: "Enrolment Code: aoR769CTBDftiRbAN | Hash: 6a32b2e40b43dc591f5404ae",
+        tasks: ["Exploratory data analysis and customer risk profiling", "Delinquency prediction and GenAI collections reporting"]
+      },
+      deloitte: {
+        title: "Data Analytics Job Simulation",
+        issuer: "Deloitte (via Forage)",
+        date: "June 20, 2026",
+        badge: "VERIFIED FORAGE SIMULATION",
+        pdfUrl: "deloitte.pdf",
+        signatory: "Tina McCreery (CHRO, Deloitte)",
+        codes: "Enrolment Code: pMSNqEi8PTyrND7TJ | Hash: 6a32b2e40b43dc591f5404ae",
+        tasks: ["Forensic spreadsheet auditing in Excel", "Translating analytical findings into executive dashboard briefs"]
+      },
+      mastercard: {
+        title: "Cybersecurity Job Simulation",
+        issuer: "Mastercard (via Forage)",
+        date: "June 20, 2026",
+        badge: "VERIFIED FORAGE SIMULATION",
+        pdfUrl: "mastercard.pdf",
+        signatory: "Tom Brunskill (Co-Founder of Forage)",
+        codes: "Enrolment Code: iAnSKycqZ6qCP4QM4 | Hash: 6a32b2e40b43dc591f5404ae",
+        tasks: ["Designed targeted phishing evaluation simulations", "Interpreted phishing telemetry and remediation protocols"]
+      },
+      unicef: {
+        title: "Digital Productivity with AI",
+        issuer: "YuWaah! Generation Unlimited & UNICEF",
+        date: "March 11, 2026",
+        badge: "VERIFIED UNICEF (95%)",
+        pdfUrl: "unicef certificate.pdf",
+        signatory: "Ms. Giorgia Varisco (Chief of Generation Unlimited, UNICEF)",
+        codes: "Final Examination Score: 95% High Honors",
+        tasks: ["Prompt engineering & AI-assisted documentation workflows", "Responsible AI usage & rapid data synthesis"]
+      }
+    };
+
+    let activeFilter = 'all';
+    let instantMode = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function setProjectFilter(cat) {
+      activeFilter = cat;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      const activeBtn = document.getElementById('tab-' + cat);
+      if (activeBtn) activeBtn.classList.add('active');
+      renderProjectsGrid();
+      refreshBuildObserver();
+    }
+
+    function renderProjectsGrid() {
+      const grid = document.getElementById('projectsGrid');
+      if (!grid) return;
+      const q = (document.getElementById('projectSearchInput')?.value || '').trim().toLowerCase();
+
+      const items = PROJECTS.filter(p => {
+        const matchCat = activeFilter === 'all' || p.categories.includes(activeFilter);
+        const hay = `${p.title} ${p.domain} ${p.summary} ${p.stack.join(' ')}`.toLowerCase();
+        const matchSearch = !q || hay.includes(q);
+        return matchCat && matchSearch;
+      });
+
+      if (items.length === 0) {
+        grid.innerHTML = '<div class="col-span-full p-8 rounded-2xl bg-[#111216] border border-white/10 text-center text-xs font-mono text-slate-400">No projects matched your filter. Click <button type="button" onclick="setProjectFilter(\'all\')" class="text-[#FF4D29] underline">All (11)</button> to reset.</div>';
+        return;
+      }
+
+      grid.innerHTML = items.map(p => {
+        const isFlagship = p.categories.includes('flagship');
+        const stateAttr = instantMode ? 'built' : 'wireframe';
+        const tagsHtml = p.stack.map(s => `<span class="px-2 py-0.5 rounded bg-black/50 border border-white/10">${escapeHtml(s)}</span>`).join('');
+
+        return `
+          <article class="rounded-2xl bg-[#111216] border ${isFlagship ? 'border-[#FF4D29]/35' : 'border-white/10'} p-4 sm:p-5 flex flex-col justify-between"
+                   data-build-node data-build-label="CARD_${p.num} // ${escapeHtml(p.title.toUpperCase())}" data-build-state="${stateAttr}">
+            <div class="figma-frame"><span class="figma-handle tl"></span><span class="figma-handle tr"></span><span class="figma-handle bl"></span><span class="figma-handle br"></span><span class="figma-dim-badge">CARD_${p.num}</span></div>
+            <div class="wireframe-overlay" aria-hidden="true">
+              <div class="flex items-center justify-between">
+                <span class="w-24 h-3 rounded bg-slate-700/80"></span>
+                <span class="w-16 h-3 rounded bg-slate-700/70"></span>
+              </div>
+              <div class="h-28 rounded-lg border border-dashed border-cyan-400/35 bg-slate-900/60 my-2 flex items-center justify-center">
+                <span class="text-[10px] font-mono text-cyan-300">BUILD_${p.num} // WIREFRAME</span>
+              </div>
+              <div class="space-y-1.5">
+                <div class="h-3.5 w-3/4 rounded bg-slate-700/70"></div>
+                <div class="h-2.5 w-full rounded bg-slate-800/70"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3 text-[10px] font-mono">
+                <span class="px-2 py-0.5 rounded ${isFlagship ? 'bg-[#FF4D29]/15 text-[#FF4D29] border border-[#FF4D29]/30 font-bold' : 'bg-white/5 text-slate-300 border border-white/10'}">${escapeHtml(p.domain)}</span>
+                <span class="text-slate-400">Sole Author: Yash</span>
+              </div>
+
+              <div class="w-full aspect-[16/9] rounded-xl overflow-hidden border border-white/10 bg-black mb-4">
+                <img src="${escapeHtml(p.screenshot)}" alt="${escapeHtml(p.title)} application preview" class="w-full h-full object-cover object-top" />
+              </div>
+
+              <div class="flex items-baseline gap-2.5 mb-2">
+                <span class="font-display text-3xl text-[#FF4D29] leading-none">${p.num}</span>
+                <h3 class="text-lg font-bold text-white leading-tight">${escapeHtml(p.title)}</h3>
+              </div>
+
+              <p class="text-xs text-slate-300 leading-relaxed mb-3">${escapeHtml(p.summary)}</p>
+              <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] font-mono text-slate-300">${tagsHtml}</div>
+            </div>
+
+              <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-white/10 text-[11px] font-mono">
+              <a href="${p.liveUrl}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-[#FF4D29] hover:opacity-90 text-white font-bold">Live Demo ↗</a>
+              <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-white/5 hover:bg-white/15 border border-white/15 text-slate-200">GitHub</a>
+              <button type="button" onclick="openProjectCaseStudy('${p.key}')" class="ml-auto px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">Case Study</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+      if (typeof refreshBuildObserver === 'function') refreshBuildObserver();
+    }
+
+    // SCROLL-BASED WIREFRAME-TO-UI CONSTRUCTION ENGINE
+    let buildObserver = null;
+
+    function instantBuildAll() {
+      instantMode = true;
+      document.querySelectorAll('[data-build-node]').forEach(node => node.setAttribute('data-build-state', 'built'));
+      const heroBtn = document.getElementById('heroSkipAnimBtn');
+      if (heroBtn) heroBtn.textContent = '100% Built ✓';
+    }
+
+    function buildNodeSequence(node) {
+      if (instantMode || node.getAttribute('data-build-state') === 'built' || node.dataset.buildingNow === '1') return;
+      node.dataset.buildingNow = '1';
+      const rect = node.getBoundingClientRect();
+      const dimBadge = node.querySelector('.figma-dim-badge');
+      if (dimBadge) dimBadge.textContent = `${Math.round(rect.width)}×${Math.round(rect.height)}`;
+      node.setAttribute('data-build-state', 'building');
+
+      setTimeout(() => {
+        node.setAttribute('data-build-state', 'built');
+      }, 420);
+    }
+
+    function refreshBuildObserver() {
+      if (buildObserver) buildObserver.disconnect();
+      const nodes = document.querySelectorAll('[data-build-node]');
+      if (instantMode || !('IntersectionObserver' in window)) {
+        instantBuildAll();
+        return;
+      }
+
+      buildObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            buildNodeSequence(entry.target);
+            buildObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+      nodes.forEach(n => {
+        if (n.getAttribute('data-build-state') !== 'built') {
+          buildObserver.observe(n);
+        }
+      });
+    }
+
+    // INTERACTIVE BEFORE/AFTER WIREFRAME-TO-LIVE SLIDER
+    const compareMap = {
+      flood: { img: "assets/previews/flood-dss.png", meta: "LUCKNOW FLOOD DSS · SPATIAL GIS / 2026", link: "https://yashverma1611.github.io/Lucknow-Flood-Portal/", note: "Leaflet hazard map + layer drawer + shelter KPIs" },
+      aqi: { img: "assets/previews/weather-aqi.png", meta: "VAYUWEATHER & AQI LIVE · OPEN-METEO REST API", link: "https://yashverma1611.github.io/weather-AQI-analytics/", note: "City geocoding bar + Chart.js trends + offline fallback" },
+      drishti: { img: "assets/previews/drishti-saathi.png", meta: "DRISHTI SAATHI · EDGE VISION PWA", link: "https://yashverma1611.github.io/drishti-saathi/", note: "Voice command matrix + COCO-SSD + optical HUD" },
+      eventpass: { img: "assets/previews/eventpass.png", meta: "EVENTPASS GATEKEEPER · CANVAS QR & FLASK", link: "https://yashverma1611.github.io/eventpass-flask/", note: "Left workspace rail + ticket grid + QR gate verification" }
+    };
+
+    function selectCompareProject(key) {
+      const cfg = compareMap[key];
+      if (!cfg) return;
+      document.getElementById('compareLiveImg').src = cfg.img;
+      document.getElementById('compareMetaLabel').textContent = cfg.meta;
+      document.getElementById('compareLiveLink').href = cfg.link;
+      document.getElementById('compareWireframeNote').textContent = cfg.note;
+      document.querySelectorAll('.cmp-pill').forEach(b => {
+        const active = b.getAttribute('data-cmp') === key;
+        b.className = active
+          ? 'cmp-pill px-3 py-1.5 rounded-lg bg-[#FF4D29] text-white font-bold'
+          : 'cmp-pill px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300';
+      });
+    }
+
+    (function initCompareSlider() {
+      const box = document.getElementById('compareContainer');
+      if (!box) return;
+      let dragging = false;
+      function setPct(pct) {
+        const clamped = Math.max(8, Math.min(92, pct));
+        box.style.setProperty('--split', clamped.toFixed(1) + '%');
+        box.setAttribute('aria-valuenow', String(Math.round(clamped)));
+      }
+      function updateFromClientX(clientX) {
+        const rect = box.getBoundingClientRect();
+        if (rect.width <= 0) return;
+        setPct(((clientX - rect.left) / rect.width) * 100);
+      }
+      box.addEventListener('mousedown', (e) => { dragging = true; updateFromClientX(e.clientX); });
+      window.addEventListener('mousemove', (e) => { if (dragging) updateFromClientX(e.clientX); });
+      window.addEventListener('mouseup', () => { dragging = false; });
+      box.addEventListener('touchstart', (e) => { dragging = true; updateFromClientX(e.touches[0].clientX); }, { passive: true });
+      box.addEventListener('touchmove', (e) => { if (dragging) updateFromClientX(e.touches[0].clientX); }, { passive: true });
+      box.addEventListener('touchend', () => { dragging = false; });
+      box.addEventListener('keydown', (e) => {
+        const cur = parseFloat(box.getAttribute('aria-valuenow') || '52');
+        if (e.key === 'ArrowLeft') { e.preventDefault(); setPct(cur - 5); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); setPct(cur + 5); }
+      });
+    })();
+
+    // MODALS (CASE STUDY & VERIFIED CERTIFICATES)
+    let activeModal = null;
+    function openProjectCaseStudy(key) {
+      const p = PROJECTS.find(item => item.key === key);
+      if (!p) return;
+      document.getElementById('certModalContent').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pr-8">
+          <span class="px-2.5 py-1 rounded text-[10px] font-mono bg-[#FF4D29]/15 text-[#FF4D29] border border-[#FF4D29]/30">${escapeHtml(p.domain)}</span>
+          <span class="text-xs font-mono text-emerald-300">Sole Builder: Yash Kumar Verma</span>
+        </div>
+        <h3 class="font-display text-4xl text-white mb-2">${escapeHtml(p.title)}</h3>
+        <p class="text-xs text-slate-300 mb-4">${escapeHtml(p.summary)}</p>
+        <div class="w-full aspect-[16/9] rounded-xl overflow-hidden border border-white/10 bg-black mb-5">
+          <img src="${escapeHtml(p.screenshot)}" alt="${escapeHtml(p.title)} screenshot" class="w-full h-full object-cover object-top" />
+        </div>
+        <div class="space-y-3 text-xs bg-black/50 border border-white/10 rounded-xl p-4">
+          <div><strong class="text-[#FF4D29] font-mono">1. PROBLEM:</strong> <span class="text-slate-200">${escapeHtml(p.problem)}</span></div>
+          <div><strong class="text-[#FF4D29] font-mono">2. WHAT I BUILT:</strong> <span class="text-slate-200">${escapeHtml(p.built)}</span></div>
+          <div><strong class="text-[#FF4D29] font-mono">3. HONEST STACK:</strong> <span class="text-slate-300 font-mono">${escapeHtml(p.stack.join(' · '))}</span></div>
+          <div><strong class="text-[#FF4D29] font-mono">4. HARD PROBLEM SOLVED:</strong> <span class="text-slate-200">${escapeHtml(p.hardProblem)}</span></div>
+          <div><strong class="text-[#FF4D29] font-mono">5. NEXT ITERATION:</strong> <span class="text-slate-200">${escapeHtml(p.nextStep)}</span></div>
+        </div>
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/10 text-xs font-mono">
+          <div class="flex flex-wrap gap-2">
+            <a href="${p.liveUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-[#FF4D29] text-white font-bold">Open Live Demo ↗</a>
+            <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-white/10 text-white">GitHub Repo</a>
+          </div>
+          <button type="button" onclick="closeCertificateModal()" class="px-4 py-2 rounded-lg bg-white/10 text-slate-300">Close (Esc)</button>
+        </div>
+      `;
+      document.getElementById('certModal').classList.remove('hidden');
+      activeModal = 'certModal';
+    }
+
+    function openCertificateModal(certKey) {
+      const c = certificates[certKey];
+      if (!c) return;
+      document.getElementById('certModalContent').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pr-8">
+          <span class="px-2.5 py-1 rounded text-[10px] font-mono bg-[#FF4D29]/15 text-[#FF4D29] border border-[#FF4D29]/30">${escapeHtml(c.badge)}</span>
+          <span class="text-xs font-mono text-slate-400">${escapeHtml(c.date)}</span>
+        </div>
+        <h3 class="font-display text-3xl sm:text-4xl text-white mb-1">${escapeHtml(c.title)}</h3>
+        <p class="text-sm font-mono text-slate-300 mb-5">${escapeHtml(c.issuer)}</p>
+        <div class="rounded-xl bg-black/50 border border-white/10 p-4 mb-4 text-xs font-mono">
+          <ul class="space-y-2">${c.tasks.map(t => `<li class="flex gap-2 text-slate-200"><span class="text-[#FF4D29]">✓</span><span>${escapeHtml(t)}</span></li>`).join('')}</ul>
+        </div>
+        <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-xs font-mono space-y-1 text-slate-300">
+          <div><strong class="text-white">Signatory:</strong> ${escapeHtml(c.signatory)}</div>
+          <div><strong class="text-white">Verification:</strong> <span class="text-slate-400">${escapeHtml(c.codes)}</span></div>
+        </div>
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/10 text-xs font-mono">
+          <a href="${c.pdfUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-[#FF4D29] text-white font-bold">Open Signed PDF ↗</a>
+          <button type="button" onclick="closeCertificateModal()" class="px-4 py-2 rounded-lg bg-white/10 text-white">Close (Esc)</button>
+        </div>
+      `;
+      document.getElementById('certModal').classList.remove('hidden');
+      activeModal = 'certModal';
+    }
+
+    function closeCertificateModal() {
+      document.getElementById('certModal').classList.add('hidden');
+      activeModal = null;
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (activeModal) closeCertificateModal();
+        toggleAiChat(false);
+        closeMobileMenu();
+      }
+    });
+
+    // TERMINAL ENGINE (XSS-safe textContent + All 11 Projects)
+    const terminalBody = document.getElementById('terminalBody');
+    const terminalInput = document.getElementById('terminalInput');
+    const commands = {
+      help: "Commands: 'projects' | 'certs' | 'skills' | 'contact' | 'sudo hire' | 'clear'",
+      projects: "ALL 11 SHIPPED BUILDS (SOLE AUTHOR: YASH KUMAR VERMA):\n" + PROJECTS.map(p => `  ${p.num}. ${p.title} [${p.stack.join(', ')}]`).join('\n'),
+      certs: "VERIFIED CREDENTIALS (5):\n  [1] Aircode Technologies — GIS Trainee (15K+ polygons)\n  [2] Tata (Forage) — GenAI Data Analytics (aoR769CTBDftiRbAN)\n  [3] Deloitte (Forage) — Data Analytics (pMSNqEi8PTyrND7TJ)\n  [4] Mastercard (Forage) — Cybersecurity (iAnSKycqZ6qCP4QM4)\n  [5] UNICEF & YuWaah! — AI Productivity (95%)",
+      skills: "DEMOABLE STACK:\n  [+] Vibe Coding & UI : HTML5, Tailwind CSS, JavaScript (ES6+), Canvas API\n  [+] Live Data & APIS : Open-Meteo API, Chart.js, Tableau, Excel\n  [+] Spatial & Python : QGIS, Leaflet.js, PyQGIS, Flask, SQLite",
+      contact: "Email: 90yashkumar@gmail.com\nGitHub: https://github.com/yashverma1611\nLinkedIn: https://linkedin.com/in/yash-kumar-verma-7405a4405/",
+      "sudo hire": "ACCESS GRANTED: Yash Kumar Verma ready for Vibe Coder & Creative Technologist roles.\nClick 'Resume PDF' in the top bar or submit the contact form!"
+    };
+
+    function handleTerminalCommand(e) {
+      e.preventDefault();
+      const raw = terminalInput.value.trim().toLowerCase();
+      if (!raw) return;
+
+      const userLine = document.createElement('div');
+      const pSpan = document.createElement('span');
+      pSpan.className = 'text-[#FF4D29] font-bold';
+      pSpan.textContent = 'guest@yash:~$ ';
+      const cSpan = document.createElement('span');
+      cSpan.className = 'text-white';
+      cSpan.textContent = raw;
+      userLine.append(pSpan, cSpan);
+      terminalBody.appendChild(userLine);
+
+      if (raw === 'clear') {
+        terminalBody.innerHTML = '<div class="text-[#FF4D29] font-bold">SHELL RESET. Type help.</div>';
+      } else if (commands[raw]) {
+        const resp = document.createElement('div');
+        resp.className = 'text-slate-300 whitespace-pre-wrap pl-3 border-l border-[#FF4D29]/50';
+        resp.textContent = commands[raw];
+        terminalBody.appendChild(resp);
+      } else {
+        const err = document.createElement('div');
+        err.className = 'text-red-400';
+        err.textContent = `Unknown command: '${raw}'. Type 'help'.`;
+        terminalBody.appendChild(err);
+      }
+      terminalInput.value = '';
+      terminalBody.scrollTop = terminalBody.scrollHeight;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const feedback = document.getElementById('contactFeedback');
+      feedback.textContent = `Brief ready for ${name}. Reach Yash directly at 90yashkumar@gmail.com or LinkedIn.`;
+      feedback.classList.remove('hidden');
+      e.target.reset();
+    }
+
+    // =========================================================
+    // 24x7 OPEN-SOURCE AI ASSISTANT & RECRUITER CHALLENGE BOT
+    // =========================================================
+    const YASH_INTRO_KEY = 'yash_ai_intro_seen_v1';
+    const YASH_CHALLENGE_STORE_KEY = 'yash_ai_challenges_v1';
+    // Optional free Web3Forms public access key to also auto-email challenges silently to 90yashkumar@gmail.com
+    const YASH_WEB3FORMS_KEY = '';
+
+    let aiOpen = false;
+    let aiInitialized = false;
+    let aiBusy = false;
+    const aiHistory = [];
+    const challengeFlow = { active: false, step: null, data: { name: '', org: '', email: '', brief: '' } };
+
+    const YASH_SYSTEM_PROMPT = `You are Kairo AI, Yash Kumar Verma's friendly, sharp digital twin and portfolio assistant on yashverma1611.github.io.
+Speak warmly and naturally like a real creative technologist — concise (2-5 sentences), confident, practical, and zero hype.
+VERIFIED FACTS ABOUT YASH KUMAR VERMA:
+- Role: Vibe Coder & Creative Technologist, BCA student at City College of Management, Lucknow, India (2025-2028).
+- Contact: 90yashkumar@gmail.com | GitHub: github.com/yashverma1611 | LinkedIn: linkedin.com/in/yash-kumar-verma-7405a4405/
+- 4 Flagship Builds (sole author):
+  01. Lucknow Flood DSS — Interactive Leaflet inundation portal + toggleable hazard/shelter layers + PyQGIS terrain scripts.
+  02. VayuWeather & AQI Live — Real-time city search using Open-Meteo geocoding + weather/AQI APIs + Chart.js (with Streamlit app in repo).
+  03. Drishti Saathi Edge AI — Assistive low-vision PWA using Web Speech API & browser TensorFlow.js COCO-SSD.
+  04. EventPass QR Gatekeeper — Deterministic Canvas QR pass generator + Flask & SQLite backend in repo.
+- 7 Additional Prototypes (05-11): QR Entry Attendance (Flask/SQLite), Password Security Analyzer (Web Crypto entropy), ShopEase Storefront (Java 17/Spring Boot 3 repo), MediCare OPD UI, ServiceMate Dispatch (Django repo), JavaBank Core Simulator (Canvas UPI QR + Java 17 repo), EduCore Campus Portal (1-click Student/Faculty/Admin + Java/SQLite repo).
+- Verified Experience & Certs: Aircode Technologies GIS Trainee (15,000+ QGIS building polygons audited), Tata GenAI Data Analytics, Deloitte Data Analytics, Mastercard Cybersecurity, UNICEF & YuWaah AI (95%).
+- Honesty rule: Always distinguish browser UI prototypes cleanly from repo backend code. Never invent metrics.
+- If a recruiter wants to give Yash a coding test, take-home task, or challenge, encourage them to type "send challenge" or click "+ Challenge" so you can collect their Name, Organization, Email, and Brief.`;
+
+    function getAiPanel() { return document.getElementById('yashAiPanel'); }
+    function getAiMessages() { return document.getElementById('yashAiMessages'); }
+    function setAiBrainStatus(label, isLive) {
+      const el = document.getElementById('yashAiBrainStatus');
+      if (!el) return;
+      el.textContent = label;
+      el.className = isLive
+        ? 'text-[10px] font-mono text-emerald-300 mt-0.5 truncate'
+        : 'text-[10px] font-mono text-cyan-300 mt-0.5 truncate';
+    }
+
+    function dismissAiTeaser() {
+      const teaser = document.getElementById('yashAiTeaser');
+      if (teaser) teaser.classList.add('hidden');
+      try { localStorage.setItem(YASH_INTRO_KEY, '1'); } catch (_) {}
+    }
+
+    function openAiChat() {
+      toggleAiChat(true);
+    }
+
+    function toggleAiChat(forceState) {
+      const panel = getAiPanel();
+      const fab = document.getElementById('yashAiFab');
+      const wrap = document.getElementById('yashAiLauncherWrap');
+      if (!panel) return;
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : panel.classList.contains('hidden');
+      aiOpen = shouldOpen;
+      if (shouldOpen) {
+        dismissAiTeaser();
+        panel.classList.remove('hidden');
+        if (wrap) wrap.classList.add('hidden');
+        if (fab) fab.setAttribute('aria-expanded', 'true');
+        if (!aiInitialized) {
+          aiInitialized = true;
+          appendBotBubble(
+            "Hey! I'm Kairo, Yash Kumar Verma's AI assistant running an open-source brain (with a fast built-in portfolio fallback so I stay online 24×7).\n\n" +
+            "Ask me anything about Yash's 11 builds, GIS & API skills, or general tech — or click 'Send Challenge' to leave a live coding task for Yash!"
+          );
+        }
+        setTimeout(() => { const inp = document.getElementById('yashAiInput'); if (inp) inp.focus(); }, 60);
+      } else {
+        panel.classList.add('hidden');
+        if (wrap) wrap.classList.remove('hidden');
+        if (fab) fab.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function appendMessageBubble(role, text) {
+      const box = getAiMessages();
+      if (!box) return null;
+      const row = document.createElement('div');
+      row.className = role === 'user' ? 'flex justify-end' : 'flex justify-start';
+      const bubble = document.createElement('div');
+      bubble.className = (role === 'user' ? 'yash-ai-msg-user' : 'yash-ai-msg-bot') + ' px-3 py-2 max-w-[88%] whitespace-pre-wrap break-words';
+      bubble.textContent = text;
+      row.appendChild(bubble);
+      box.appendChild(row);
+      box.scrollTop = box.scrollHeight;
+      return row;
+    }
+
+    function appendBotBubble(text) { return appendMessageBubble('bot', text); }
+    function appendUserBubble(text) { return appendMessageBubble('user', text); }
+
+    function appendChallengeTicketCard(ticket) {
+      const box = getAiMessages();
+      if (!box) return;
+      const card = document.createElement('div');
+      card.className = 'p-3 rounded-xl bg-[#0D0E12] border border-cyan-400/40 space-y-2 text-[11px] font-mono';
+
+      const head = document.createElement('div');
+      head.className = 'flex items-center justify-between gap-2 text-cyan-300 font-bold';
+      const idEl = document.createElement('span');
+      idEl.textContent = `CHALLENGE LOGGED · ${ticket.id}`;
+      const statusEl = document.createElement('span');
+      statusEl.className = 'text-emerald-300';
+      statusEl.textContent = ticket.autoDelivered ? 'EMAILED ✓' : 'READY TO SEND';
+      head.append(idEl, statusEl);
+
+      const meta = document.createElement('div');
+      meta.className = 'space-y-1 text-slate-300';
+      const l1 = document.createElement('div');
+      l1.textContent = `From: ${ticket.name} (${ticket.org})`;
+      const l2 = document.createElement('div');
+      l2.textContent = `Reply To: ${ticket.email}`;
+      const l3 = document.createElement('div');
+      l3.className = 'text-slate-200 pt-1 border-t border-white/10 whitespace-pre-wrap';
+      l3.textContent = `Task: ${ticket.brief}`;
+      meta.append(l1, l2, l3);
+
+      const plainSummary =
+        `Recruiter Challenge [${ticket.id}]\n` +
+        `From: ${ticket.name}\nOrganization: ${ticket.org}\nReply Email: ${ticket.email}\n\n` +
+        `Challenge Brief:\n${ticket.brief}\n\nPlease send the completed result & live link back to ${ticket.email}.`;
+
+      const mailtoHref = `mailto:90yashkumar@gmail.com?subject=${encodeURIComponent(`[Portfolio Challenge ${ticket.id}] ${ticket.org} - ${ticket.name}`)}&body=${encodeURIComponent(plainSummary)}`;
+
+      const actions = document.createElement('div');
+      actions.className = 'flex flex-wrap gap-2 pt-1';
+
+      const mailLink = document.createElement('a');
+      mailLink.href = mailtoHref;
+      mailLink.className = 'px-2.5 py-1.5 rounded-lg bg-[#FF4D29] text-white font-bold';
+      mailLink.textContent = 'Send to Yash ↗';
+
+      const copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'px-2.5 py-1.5 rounded-lg bg-white/10 text-white hover:bg-white/20';
+      copyBtn.textContent = 'Copy Brief';
+      copyBtn.addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(plainSummary).then(() => { copyBtn.textContent = 'Copied ✓'; }).catch(() => { copyBtn.textContent = 'Ready above'; });
+        } else {
+          copyBtn.textContent = 'Select above';
+        }
+      });
+
+      actions.append(mailLink, copyBtn);
+      card.append(head, meta, actions);
+      box.appendChild(card);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function startChallengeIntake() {
+      if (!aiOpen) openAiChat();
+      challengeFlow.active = true;
+      challengeFlow.step = 'name';
+      challengeFlow.data = { name: '', org: '', email: '', brief: '' };
+      appendBotBubble("Awesome — I'd love to take a challenge or task for Yash! (Type 'cancel' anytime to exit.)\n\nStep 1 of 4: What is your name?");
+    }
+
+    async function finalizeChallengeIntake() {
+      const id = 'YASH-' + Math.floor(1000 + Math.random() * 9000);
+      const ticket = { ...challengeFlow.data, id, createdAt: new Date().toISOString(), autoDelivered: false };
+      challengeFlow.active = false;
+      challengeFlow.step = null;
+
+      try {
+        const prev = JSON.parse(localStorage.getItem(YASH_CHALLENGE_STORE_KEY) || '[]');
+        prev.unshift(ticket);
+        localStorage.setItem(YASH_CHALLENGE_STORE_KEY, JSON.stringify(prev.slice(0, 10)));
+      } catch (_) {}
+
+      if (YASH_WEB3FORMS_KEY) {
+        try {
+          const r = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              access_key: YASH_WEB3FORMS_KEY,
+              subject: `[Portfolio Challenge ${id}] ${ticket.org} (${ticket.name})`,
+              from_name: ticket.name,
+              replyto: ticket.email,
+              organization: ticket.org,
+              message: ticket.brief
+            })
+          });
+          if (r.ok) ticket.autoDelivered = true;
+        } catch (_) {}
+      }
+
+      appendBotBubble(
+        ticket.autoDelivered
+          ? `All locked in, ${ticket.name}! Your task brief for ${ticket.org} has been forwarded to Yash, and he'll reply to ${ticket.email} with the finished result.`
+          : `All set, ${ticket.name}! I've packaged your ${ticket.org} challenge ticket (${id}) below. Click "Send to Yash ↗" to dispatch it straight to 90yashkumar@gmail.com so Yash can send the result back to ${ticket.email}.`
+      );
+      appendChallengeTicketCard(ticket);
+    }
+
+    function handleChallengeStepInput(text) {
+      const low = text.trim().toLowerCase();
+      if (['cancel', 'stop', 'exit', 'nevermind', 'quit'].includes(low)) {
+        challengeFlow.active = false;
+        challengeFlow.step = null;
+        appendBotBubble("No problem — cancelled the challenge form. Feel free to ask me anything else about Yash or his builds!");
+        return true;
+      }
+
+      if (challengeFlow.step === 'name') {
+        if (text.length < 2) {
+          appendBotBubble("Could you share your full name (at least 2 characters)?");
+          return true;
+        }
+        challengeFlow.data.name = text;
+        challengeFlow.step = 'org';
+        appendBotBubble(`Nice to meet you, ${text}! Step 2 of 4: Which organization or company are you from?`);
+        return true;
+      }
+
+      if (challengeFlow.step === 'org') {
+        if (text.length < 2) {
+          appendBotBubble("Please enter your company, studio, or organization name (or 'Independent'):");
+          return true;
+        }
+        challengeFlow.data.org = text;
+        challengeFlow.step = 'email';
+        appendBotBubble(`Got it (${text}). Step 3 of 4: What email address should Yash send the completed task result to?`);
+        return true;
+      }
+
+      if (challengeFlow.step === 'email') {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(text)) {
+          appendBotBubble("Hmm, that email looks slightly off — please share an email like recruiter@company.com so Yash can reply.");
+          return true;
+        }
+        challengeFlow.data.email = text;
+        challengeFlow.step = 'brief';
+        appendBotBubble("Perfect. Step 4 of 4: Describe the coding task, challenge scope, or deadline you'd like Yash to build:");
+        return true;
+      }
+
+      if (challengeFlow.step === 'brief') {
+        if (text.length < 8) {
+          appendBotBubble("Add a quick sentence describing what Yash should build or solve (plus deadline if any)!");
+          return true;
+        }
+        challengeFlow.data.brief = text;
+        finalizeChallengeIntake();
+        return true;
+      }
+
+      return false;
+    }
+
+    function generateSmartLocalReply(query) {
+      const q = query.toLowerCase();
+
+      // Match specific project mentions dynamically
+      const matched = PROJECTS.find(p =>
+        q.includes(p.key.toLowerCase()) ||
+        q.includes(p.title.toLowerCase().split(' ')[0]) ||
+        (p.key === 'aqi' && (q.includes('weather') || q.includes('aqi'))) ||
+        (p.key === 'flood' && (q.includes('flood') || q.includes('gis') || q.includes('map'))) ||
+        (p.key === 'drishti' && (q.includes('drishti') || q.includes('vision') || q.includes('tensorflow'))) ||
+        (p.key === 'pwanalyzer' && (q.includes('password') || q.includes('entropy') || q.includes('security')))
+      );
+      if (matched) {
+        return `${matched.title} (#${matched.num}, ${matched.domain}) — ${matched.summary}\n\nHonest stack: ${matched.stack.join(', ')}. Hardest engineering fix: ${matched.hardProblem}\n\nWant to send Yash a related challenge? Just click "+ Challenge"!`;
+      }
+
+      if (/\b(hi|hello|hey|hlo|yo|namaste|sup|good morning|good evening)\b/i.test(q)) {
+        return "Hey! Doing great and ready 24×7. I'm Kairo, Yash Kumar Verma's digital twin — ask me what Yash built in QGIS, live APIs, Flask, or Canvas, or throw a recruiter test task my way!";
+      }
+      if (/who are you|about you|yourself|what can you do|your brain|open source/.test(q)) {
+        return "I'm Kairo AI, Yash's digital twin! I connect to a CORS-enabled open-source LLM backend when available and back it up with an always-online built-in brain loaded with all 11 builds, 5 verified PDF certificates, and a 4-step recruiter challenge intake system.";
+      }
+      if (/flagship|best|start|first|top|recommend/.test(q)) {
+        return "Start with these 3 Flagships:\n1) Lucknow Flood DSS — interactive Leaflet hazard portal built alongside real 15,000+ QGIS building polygon audits.\n2) VayuWeather & AQI Live — live city search powered by real Open-Meteo APIs & Chart.js.\n3) EventPass QR Gatekeeper — deterministic Canvas QR passes paired with a Flask/SQLite backend in the repo.\n\nAll cards right above open live without logins!";
+      }
+      if (/skill|stack|api|qgis|python|flask|java|react|ai|vibe/.test(q)) {
+        return "Yash bridges Vibe Coding (HTML5, Tailwind, vanilla JS ES6+, Canvas API, Web Speech, TF.js) with spatial data (QGIS/PyQGIS, Leaflet.js) and real REST integrations (Open-Meteo API, Chart.js), plus Python/Flask/SQLite and Java/Spring Boot source repos. Zero inflated claims — UI prototypes stay labeled honestly.";
+      }
+      if (/cert|aircode|tata|deloitte|mastercard|unicef|experience|intern|degree|bca|education/.test(q)) {
+        return "Yash completed a GIS Trainee tenure at Aircode Technologies auditing 15,000+ building polygons in QGIS, scored 95% in UNICEF & YuWaah!'s AI course, and holds verified Forage certificates from Tata (GenAI Analytics), Deloitte (Data Analytics), and Mastercard (Cybersecurity). He's currently pursuing his BCA at City College of Management, Lucknow.";
+      }
+      if (/resume|cv|contact|email|linkedin|github|hire|available/.test(q)) {
+        return "Yash is open for Vibe Coder, Creative Technologist, & Data/GIS internships or roles. Grab his 1-page PDF using 'Resume PDF' in the top bar, email 90yashkumar@gmail.com, or click 'Send Challenge' right below if you want to assign a live test task!";
+      }
+
+      return "Great question! Yash is a Vibe Coder & Creative Technologist from Lucknow who built 11 working web apps across spatial GIS (Lucknow Flood DSS), live REST telemetry (VayuWeather & AQI), edge vision (Drishti Saathi), and full-stack prototypes.\n\nTry asking about a specific build, his Aircode GIS experience, or click '🎯 Send Challenge' below to assign a real task!";
+    }
+
+    async function queryOpenSourceAiBrain(userText) {
+      const compactHistory = aiHistory.slice(-6).map(m => ({ role: m.role, content: m.content }));
+      const messages = [
+        { role: 'system', content: YASH_SYSTEM_PROMPT },
+        ...compactHistory,
+        { role: 'user', content: userText }
+      ];
+
+      // 1. Primary: Free Keyless Open-Source CORS Endpoint (Pollinations)
+      try {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 7500);
+        const res = await fetch('https://gen.pollinations.ai/v1/chat/completions', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages, temperature: 0.72 }),
+          signal: ctrl.signal
+        });
+        clearTimeout(tid);
+        if (res.ok) {
+          const data = await res.json();
+          const content = data?.choices?.[0]?.message?.content?.trim();
+          if (content && !content.startsWith('<!')) {
+            setAiBrainStatus('LIVE OPEN-SOURCE AI · 24×7 ACTIVE', true);
+            return content;
+          }
+        }
+      } catch (_) {}
+
+      // 2. Secondary: Pollinations GET text fallback
+      try {
+        const ctrl2 = new AbortController();
+        const tid2 = setTimeout(() => ctrl2.abort(), 6000);
+        const briefCtx = `${YASH_SYSTEM_PROMPT}\n\nVisitor question: ${userText}\nReply naturally in <=80 words:`;
+        const res2 = await fetch(`https://gen.pollinations.ai/text/${encodeURIComponent(briefCtx)}`, { signal: ctrl2.signal });
+        clearTimeout(tid2);
+        if (res2.ok) {
+          const txt = (await res2.text()).trim();
+          if (txt && txt.length > 8 && !txt.startsWith('<')) {
+            setAiBrainStatus('LIVE OPEN-SOURCE AI · 24×7 ACTIVE', true);
+            return txt;
+          }
+        }
+      } catch (_) {}
+
+      // 3. Guaranteed 24x7 Portfolio Intelligence Fallback (instant, never fails offline or under rate limits)
+      setAiBrainStatus('PORTFOLIO AI BRAIN · ALWAYS-ON', false);
+      return generateSmartLocalReply(userText);
+    }
+
+    function sendQuickAiPrompt(text) {
+      if (!aiOpen) openAiChat();
+      const inp = document.getElementById('yashAiInput');
+      if (inp) inp.value = text;
+      handleAiChatSubmit({ preventDefault: () => {} });
+    }
+
+    async function handleAiChatSubmit(e) {
+      e.preventDefault();
+      if (aiBusy) return;
+      const inp = document.getElementById('yashAiInput');
+      const sendBtn = document.getElementById('yashAiSendBtn');
+      const text = (inp?.value || '').trim();
+      if (!text) return;
+      inp.value = '';
+
+      appendUserBubble(text);
+
+      // Handle active recruiter challenge multi-step collection
+      if (challengeFlow.active) {
+        handleChallengeStepInput(text);
+        return;
+      }
+
+      // Detect natural intent to assign a challenge / task
+      if (/\b(send|give|assign|drop|take|submit)\b.*\b(task|challenge|assignment|test|problem)\b|\b(coding test|take-home|recruiter challenge|hire challenge)\b/i.test(text)) {
+        startChallengeIntake();
+        return;
+      }
+
+      aiBusy = true;
+      if (sendBtn) sendBtn.disabled = true;
+      const typingRow = appendBotBubble('Thinking...');
+      const reply = await queryOpenSourceAiBrain(text);
+      if (typingRow && typingRow.parentNode) typingRow.remove();
+
+      aiHistory.push({ role: 'user', content: text }, { role: 'assistant', content: reply });
+      if (aiHistory.length > 16) aiHistory.splice(0, aiHistory.length - 16);
+      appendBotBubble(reply);
+
+      aiBusy = false;
+      if (sendBtn) sendBtn.disabled = false;
+    }
+
+    // Show the 1-time attractive self-intro teaser on first visit only
+    (function initAiIntroTeaser() {
+      let seen = false;
+      try { seen = localStorage.getItem(YASH_INTRO_KEY) === '1'; } catch (_) {}
+      const teaser = document.getElementById('yashAiTeaser');
+      if (!seen && teaser) teaser.classList.remove('hidden');
+    })();
+
+    // Boot sequence
+    renderProjectsGrid();
+    refreshBuildObserver();
+
+    window.addEventListener('scroll', () => {
+      if (instantMode) return;
+      const nodes = document.querySelectorAll('[data-build-node][data-build-state="wireframe"]');
+      nodes.forEach(n => {
+        const r = n.getBoundingClientRect();
+        if (r.top < window.innerHeight * 0.88 && r.bottom > 80) {
+          buildNodeSequence(n);
+        }
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>
